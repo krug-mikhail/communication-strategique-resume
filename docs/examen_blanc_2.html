@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen blanc 2 — Communication Stratégique (Difficile)</title>
+<style>
+  :root{
+    --acc:#1e40af; --acc2:#1e3a8a; --vert:#15803d; --orange:#c2410c;
+    --rouge:#b91c1c; --jaune:#ca8a04;
+    --fond:#f8fafc; --carte:#fff; --texte:#1f2937; --gris:#6b7280;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--fond);color:var(--texte);line-height:1.55;padding-bottom:120px;
+    -webkit-text-size-adjust:100%}
+  header{background:linear-gradient(135deg,var(--acc),var(--acc2));
+    color:#fff;padding:32px 20px 26px;text-align:center}
+  header h1{font-size:1.5rem;margin-bottom:6px}
+  header p{opacity:.92;font-size:.93rem}
+  .wrap{max-width:820px;margin:0 auto;padding:18px 16px}
+  .intro{background:var(--carte);border-radius:14px;padding:18px 20px;margin:16px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,.06);font-size:.93rem}
+  .intro b{color:var(--acc2)}
+  .intro table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.88rem}
+  .intro th,.intro td{padding:6px 8px;text-align:left;border-bottom:1px solid #e5e7eb}
+  .intro th{background:#e0e7ff;color:var(--acc2)}
+  .nav-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .nav-links a{background:#dbeafe;color:var(--acc2);padding:5px 10px;border-radius:6px;
+    text-decoration:none;font-size:.82rem;font-weight:600}
+  .nav-links a:hover{background:#bfdbfe}
+  .nav-links a.current{background:var(--acc);color:#fff}
+  .partie{margin:32px 0 12px;padding:14px 18px;background:linear-gradient(135deg,var(--acc),var(--acc2));
+    color:#fff;border-radius:8px;font-weight:700;font-size:1.05rem;letter-spacing:.02em}
+  .partie .points{float:right;background:rgba(255,255,255,.2);padding:3px 10px;border-radius:12px;
+    font-size:.85rem;font-weight:600}
+  .section{margin:18px 0 12px;padding:7px 14px;background:#1e40af;color:#fff;
+    border-radius:6px;font-weight:600;font-size:.92rem;opacity:.9}
+  .question{background:var(--carte);border-radius:12px;padding:18px;margin:12px 0;
+    box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .question.answered{border-left:4px solid var(--vert)}
+  .question.contenu{border-top:3px solid var(--vert)}
+  .question.reflexion{border-top:3px solid var(--orange)}
+  .question.elab{border-top:3px solid var(--rouge)}
+  .q-tag{display:inline-block;font-size:.72rem;font-weight:700;
+    background:#dbeafe;color:#1e40af;
+    padding:3px 9px;border-radius:20px;margin-bottom:10px;letter-spacing:.04em}
+  .q-type{display:inline-block;font-size:.7rem;font-weight:600;
+    padding:2px 8px;border-radius:20px;margin-left:6px;text-transform:uppercase;letter-spacing:.04em}
+  .q-type.contenu{background:#d1fae5;color:#065f46}
+  .q-type.reflexion{background:#fed7aa;color:#9a3412}
+  .q-type.elab{background:#fecaca;color:#991b1b}
+  .q-points{display:inline-block;font-size:.7rem;font-weight:700;
+    background:#fef3c7;color:#92400e;padding:2px 8px;border-radius:20px;margin-left:4px}
+  .q-text{font-weight:600;margin-bottom:12px;font-size:.97rem}
+  .q-text code{background:#f1f5f9;padding:1px 6px;border-radius:5px;font-family:"SF Mono",Menlo,monospace;font-size:.86em}
+  .q-data{background:#e0e7ff;border-left:4px solid var(--acc);padding:9px 13px;
+    border-radius:6px;margin:8px 0;font-size:.9rem;line-height:1.5}
+  .options{list-style:none}
+  .options li{margin:6px 0}
+  .options label{display:block;border:2px solid #e5e7eb;border-radius:9px;padding:10px 14px;
+    cursor:pointer;transition:.15s;font-size:.93rem}
+  .options label:hover{border-color:var(--acc);background:#eff6ff}
+  .options input[type=radio]{margin-right:8px;cursor:pointer;vertical-align:middle}
+  .options label:has(input:checked){border-color:var(--acc);background:#dbeafe;font-weight:600}
+  .opt-letter{font-weight:700;color:var(--acc);margin-right:6px}
+  textarea{width:100%;border:2px solid #e5e7eb;border-radius:9px;padding:10px 12px;
+    font-family:inherit;font-size:.93rem;resize:vertical;min-height:140px;
+    background:#fafbfc;color:var(--texte)}
+  textarea:focus{border-color:var(--acc);background:#fff;outline:none}
+  .hint{font-size:.82rem;color:var(--gris);margin-top:6px;font-style:italic}
+  .final-section{background:linear-gradient(135deg,#dbeafe,#bfdbfe);
+    border-radius:14px;padding:24px 22px;margin-top:24px;
+    text-align:center;border:2px solid var(--acc)}
+  .final-section h3{color:var(--acc2);margin-bottom:10px;font-size:1.15rem}
+  .answered-count{font-size:1.1rem;font-weight:700;color:var(--acc2);margin:10px 0}
+  .final-buttons{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+  .btn{padding:11px 20px;border:none;border-radius:9px;font-size:.95rem;font-weight:700;
+    cursor:pointer;transition:.15s;font-family:inherit}
+  .btn-primary{background:var(--acc);color:#fff}
+  .btn-primary:hover{background:var(--acc2)}
+  .btn-secondary{background:#fff;color:var(--acc);border:2px solid var(--acc)}
+  .btn-secondary:hover{background:#eff6ff}
+  .final-msg{margin-top:14px;font-size:.92rem;color:var(--acc2);line-height:1.5}
+  .barre{position:fixed;bottom:0;left:0;right:0;background:#fff;
+    box-shadow:0 -2px 12px rgba(0,0,0,.12);padding:10px 16px;z-index:10}
+  .barre-in{max-width:820px;margin:0 auto;display:flex;align-items:center;
+    justify-content:space-between;gap:12px}
+  .progress{flex:1;height:9px;background:#e5e7eb;border-radius:6px;overflow:hidden}
+  .progress span{display:block;height:100%;width:0;background:var(--acc);transition:.3s}
+  .score{font-weight:700;color:var(--acc2);white-space:nowrap;font-size:.92rem}
+  .reset{background:none;border:1.5px solid #cbd5e1;color:var(--gris);
+    border-radius:8px;padding:6px 12px;font-size:.82rem;cursor:pointer}
+  .reset:hover{border-color:var(--acc);color:var(--acc)}
+  footer{text-align:center;color:var(--gris);font-size:.82rem;padding:24px 16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Examen blanc 2 — Communication Stratégique (Difficile)</h1>
+  <p>Stress-test · niveau au-dessus de l'examen réel · pièges, application fine, cadres combinés</p>
+</header>
+
+<div class="wrap">
+
+<div class="intro">
+<b>Format de l'examen — confirmé par la prof Illia (slide 22)</b>
+<table>
+<tr><th>Type</th><th>Nb</th><th>Pts/Q</th><th>Total</th></tr>
+<tr><td>QCM Contenu (définitions, concepts, théories)</td><td>15</td><td>1</td><td>15</td></tr>
+<tr><td>QCM Réflexion (application des cadres à un cas)</td><td>9</td><td>4</td><td>36</td></tr>
+<tr><td>Question d'élaboration (création)</td><td>1</td><td>9</td><td>9</td></tr>
+<tr style="font-weight:700"><td>TOTAL</td><td>25</td><td>—</td><td><b>60</b></td></tr>
+</table>
+
+<b>Note (max 6)</b> = ((SCORE × 5 / 60) + 1). <b>Pour réussir : ≥ 36 pts</b>.<br>
+<b>Mode d'emploi.</b> Réponds à chaque question. Pas de corrigé pendant l'examen. À la fin, copie/télécharge tes réponses et envoie-les-moi dans le chat pour correction.
+<div class="nav-links">
+  <a href="./examen_blanc_1.html">Examen 1 (Réaliste)</a>
+  <a href="./examen_blanc_2.html" class="current">Examen 2 (Difficile)</a>
+</div>
+</div>
+
+<div class="partie"><span class="points">15 pts</span>PARTIE 1 — QCM Contenu (15 questions × 1 pt = 15 pts)</div>
+<div class="section">Bloc 1 · Communication commerciale (Q1-Q5)</div>
+<div class="question contenu" data-q="1" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q1</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Le modèle <b>Two-way Symmetric</b> de Grunig &amp; Hunt diffère du <b>Two-way Asymmetric</b> principalement parce que :</div>
+<ul class="options">
+<li><label><input type="radio" name="q1" value="a"><span class="opt-letter">a.</span>Il n'utilise pas la communication bidirectionnelle</label></li>
+<li><label><input type="radio" name="q1" value="b"><span class="opt-letter">b.</span>Il vise la compréhension mutuelle et la négociation, pas la persuasion</label></li>
+<li><label><input type="radio" name="q1" value="c"><span class="opt-letter">c.</span>Il n'utilise pas de recherche formelle</label></li>
+<li><label><input type="radio" name="q1" value="d"><span class="opt-letter">d.</span>Il est unidirectionnel</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="2" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q2</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Dans le modèle <b>Birkigt-Stadler</b>, un <b>symbole bien utilisé</b> doit (au minimum) :</div>
+<ul class="options">
+<li><label><input type="radio" name="q2" value="a"><span class="opt-letter">a.</span>Être moderne et coloré</label></li>
+<li><label><input type="radio" name="q2" value="b"><span class="opt-letter">b.</span>Être adopté par les concurrents</label></li>
+<li><label><input type="radio" name="q2" value="c"><span class="opt-letter">c.</span>Exprimer les valeurs, être cohérent avec l'histoire, apparaître de manière répétitive</label></li>
+<li><label><input type="radio" name="q2" value="d"><span class="opt-letter">d.</span>Coûter cher à designer</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="3" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q3</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Selon Rossiter &amp; Percy (1997), le <b>brief publicitaire</b> contient (entre autres) :</div>
+<ul class="options">
+<li><label><input type="radio" name="q3" value="a"><span class="opt-letter">a.</span>Le budget exact et les délais de production</label></li>
+<li><label><input type="radio" name="q3" value="b"><span class="opt-letter">b.</span>La cible (buyer persona), la motivation pas unique, la motivation unique, le trade-off</label></li>
+<li><label><input type="radio" name="q3" value="c"><span class="opt-letter">c.</span>Les KPIs et la liste des médias</label></li>
+<li><label><input type="radio" name="q3" value="d"><span class="opt-letter">d.</span>Le contrat avec l'agence et les clauses légales</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="4" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q4</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Le <b>convoyeur</b> dans une publicité (Rossiter &amp; Percy) est :</div>
+<ul class="options">
+<li><label><input type="radio" name="q4" value="a"><span class="opt-letter">a.</span>Le messager / influenceur qui porte le message</label></li>
+<li><label><input type="radio" name="q4" value="b"><span class="opt-letter">b.</span>Un élément symbolique ou visuel qui transmet de façon indirecte le message ou la valeur centrale</label></li>
+<li><label><input type="radio" name="q4" value="c"><span class="opt-letter">c.</span>Le canal de diffusion (TV, web, papier)</label></li>
+<li><label><input type="radio" name="q4" value="d"><span class="opt-letter">d.</span>Le slogan principal de la campagne</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="5" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q5</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Selon le modèle <b>ELM (Petty &amp; Cacioppo)</b>, une route <b>périphérique</b> est privilégiée quand :</div>
+<ul class="options">
+<li><label><input type="radio" name="q5" value="a"><span class="opt-letter">a.</span>Le récepteur est très impliqué et motivé à traiter l'information</label></li>
+<li><label><input type="radio" name="q5" value="b"><span class="opt-letter">b.</span>Le récepteur a une faible élaboration et utilise des heuristiques</label></li>
+<li><label><input type="radio" name="q5" value="c"><span class="opt-letter">c.</span>Le message est uniquement textuel</label></li>
+<li><label><input type="radio" name="q5" value="d"><span class="opt-letter">d.</span>Le récepteur n'a pas accès à internet</label></li>
+</ul>
+</div>
+<div class="section">Bloc 2 · Communication non commerciale (Q6-Q10)</div>
+<div class="question contenu" data-q="6" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q6</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Une partie prenante <b>légitime mais sans pouvoir ni urgence</b> est classée par Mitchell-Agle-Wood comme :</div>
+<ul class="options">
+<li><label><input type="radio" name="q6" value="a"><span class="opt-letter">a.</span>Définitive</label></li>
+<li><label><input type="radio" name="q6" value="b"><span class="opt-letter">b.</span>Dominante</label></li>
+<li><label><input type="radio" name="q6" value="c"><span class="opt-letter">c.</span>Discrétionnaire</label></li>
+<li><label><input type="radio" name="q6" value="d"><span class="opt-letter">d.</span>Dangereuse</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="7" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q7</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Le KPI <b>Out-take</b> de Lindenmann mesure :</div>
+<ul class="options">
+<li><label><input type="radio" name="q7" value="a"><span class="opt-letter">a.</span>Les sorties tangibles (nombre de posts)</label></li>
+<li><label><input type="radio" name="q7" value="b"><span class="opt-letter">b.</span>L'attention et la mémorisation du message par le public cible</label></li>
+<li><label><input type="radio" name="q7" value="c"><span class="opt-letter">c.</span>Le changement d'attitude ou de comportement</label></li>
+<li><label><input type="radio" name="q7" value="d"><span class="opt-letter">d.</span>La réputation institutionnelle</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="8" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q8</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Selon <b>Hallahan (2014)</b>, l'objectif « rallier » (advocacy) vise :</div>
+<ul class="options">
+<li><label><input type="radio" name="q8" value="a"><span class="opt-letter">a.</span>Faire connaître la marque à un nouveau public</label></li>
+<li><label><input type="radio" name="q8" value="b"><span class="opt-letter">b.</span>Mobiliser un public déjà acquis pour défendre une cause / faire pression</label></li>
+<li><label><input type="radio" name="q8" value="c"><span class="opt-letter">c.</span>Vendre directement un produit</label></li>
+<li><label><input type="radio" name="q8" value="d"><span class="opt-letter">d.</span>Mémoriser un slogan</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="9" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q9</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">La théorie de l'excellence (Grunig) prescrit comme <b>fonction RP idéale</b> :</div>
+<ul class="options">
+<li><label><input type="radio" name="q9" value="a"><span class="opt-letter">a.</span>Une fonction subordonnée au marketing</label></li>
+<li><label><input type="radio" name="q9" value="b"><span class="opt-letter">b.</span>Une fonction stratégique liée au top management, two-way symmetric, basée sur recherche</label></li>
+<li><label><input type="radio" name="q9" value="c"><span class="opt-letter">c.</span>Une fonction limitée à la communication de crise</label></li>
+<li><label><input type="radio" name="q9" value="d"><span class="opt-letter">d.</span>Une fonction externalisée à une agence</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="10" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q10</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">La stratégie de messaging <b>dialogique</b> (Werder) implique :</div>
+<ul class="options">
+<li><label><input type="radio" name="q10" value="a"><span class="opt-letter">a.</span>Un monologue formel de l'organisation</label></li>
+<li><label><input type="radio" name="q10" value="b"><span class="opt-letter">b.</span>Un échange réciproque avec écoute des publics et co-construction du message</label></li>
+<li><label><input type="radio" name="q10" value="c"><span class="opt-letter">c.</span>Un discours uniquement émotionnel</label></li>
+<li><label><input type="radio" name="q10" value="d"><span class="opt-letter">d.</span>Une stratégie de silence</label></li>
+</ul>
+</div>
+<div class="section">Bloc 3 · Employés et médias (Q11-Q15)</div>
+<div class="question contenu" data-q="11" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q11</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Dans le CVF de Cameron &amp; Quinn, la culture <b>Clan</b> se caractérise par :</div>
+<ul class="options">
+<li><label><input type="radio" name="q11" value="a"><span class="opt-letter">a.</span>Compétition, résultats externes, performance</label></li>
+<li><label><input type="radio" name="q11" value="b"><span class="opt-letter">b.</span>Innovation, prise de risque, agilité</label></li>
+<li><label><input type="radio" name="q11" value="c"><span class="opt-letter">c.</span>Collaboration, mentoring, esprit familial, focus interne et flexibilité</label></li>
+<li><label><input type="radio" name="q11" value="d"><span class="opt-letter">d.</span>Contrôle, processus, hiérarchie</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="12" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q12</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">L'<b>agenda-setting de 3<sup>e</sup> niveau (network)</b> de McCombs étudie :</div>
+<ul class="options">
+<li><label><input type="radio" name="q12" value="a"><span class="opt-letter">a.</span>Quels sujets sont saillants</label></li>
+<li><label><input type="radio" name="q12" value="b"><span class="opt-letter">b.</span>Quels attributs sont associés à chaque sujet</label></li>
+<li><label><input type="radio" name="q12" value="c"><span class="opt-letter">c.</span>Comment les sujets sont liés entre eux dans l'esprit du public (réseau d'associations)</label></li>
+<li><label><input type="radio" name="q12" value="d"><span class="opt-letter">d.</span>Quels médias sont les plus regardés</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="13" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q13</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">La perspective <b>culturelle</b> en communication organisationnelle (Krone, Jablin, Putnam) considère l'organisation comme :</div>
+<ul class="options">
+<li><label><input type="radio" name="q13" value="a"><span class="opt-letter">a.</span>Une machine optimisable</label></li>
+<li><label><input type="radio" name="q13" value="b"><span class="opt-letter">b.</span>Un système de symboles, rituels et histoires partagées qui constituent l'identité</label></li>
+<li><label><input type="radio" name="q13" value="c"><span class="opt-letter">c.</span>Un ensemble d'individus rationnels</label></li>
+<li><label><input type="radio" name="q13" value="d"><span class="opt-letter">d.</span>Un système de contraintes économiques</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="14" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q14</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Smidts et al. (2001) ont montré que le « <b>perceived external prestige</b> » (le prestige externe perçu par les employés) :</div>
+<ul class="options">
+<li><label><input type="radio" name="q14" value="a"><span class="opt-letter">a.</span>N'a aucun effet sur l'identification organisationnelle</label></li>
+<li><label><input type="radio" name="q14" value="b"><span class="opt-letter">b.</span>A un effet positif sur l'identification organisationnelle des employés</label></li>
+<li><label><input type="radio" name="q14" value="c"><span class="opt-letter">c.</span>Diminue la performance</label></li>
+<li><label><input type="radio" name="q14" value="d"><span class="opt-letter">d.</span>Est mesurable uniquement par sondage public</label></li>
+</ul>
+</div>
+<div class="question contenu" data-q="15" data-type="qcm" data-subtype="contenu">
+<span class="q-tag">Q15</span><span class="q-type contenu">CONTENU</span><span class="q-points">1 pt</span>
+<div class="q-text">Selon <b>Baron (2013)</b>, la <b>nonmarket strategy</b> désigne :</div>
+<ul class="options">
+<li><label><input type="radio" name="q15" value="a"><span class="opt-letter">a.</span>La stratégie d'expansion à l'international</label></li>
+<li><label><input type="radio" name="q15" value="b"><span class="opt-letter">b.</span>La stratégie sur les marchés financiers</label></li>
+<li><label><input type="radio" name="q15" value="c"><span class="opt-letter">c.</span>La gestion de l'environnement institutionnel hors marché (gouvernements, ONG, médias, opinion publique)</label></li>
+<li><label><input type="radio" name="q15" value="d"><span class="opt-letter">d.</span>La stratégie de prix dans les marchés non concurrentiels</label></li>
+</ul>
+</div>
+<div class="partie"><span class="points">36 pts</span>PARTIE 2 — QCM Réflexion (9 questions × 4 pts = 36 pts)</div>
+<div class="section">Bloc 1 · Application piégeuse (Q16-Q18)</div>
+<div class="question reflexion" data-q="16" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q16</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text"><b>Dove</b> a lancé en 2024 sa campagne « Anti-AI » en s'engageant à ne pas utiliser d'images générées par IA. Du point de vue de Birkigt-Stadler, c'est un alignement de :</div>
+<ul class="options">
+<li><label><input type="radio" name="q16" value="a"><span class="opt-letter">a.</span>Symbole + communication seuls</label></li>
+<li><label><input type="radio" name="q16" value="b"><span class="opt-letter">b.</span>Valeurs + communication seulement, sans engagement comportemental concret</label></li>
+<li><label><input type="radio" name="q16" value="c"><span class="opt-letter">c.</span>Valeurs (anti-stéréotypes), communication (campagne), comportements (engagement formel) — cohérence des 4 piliers renforcée</label></li>
+<li><label><input type="radio" name="q16" value="d"><span class="opt-letter">d.</span>Aucun pilier — c'est juste du marketing</label></li>
+</ul>
+</div>
+<div class="question reflexion" data-q="17" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q17</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Les <b>parodies</b> de la campagne Dove Real Beauty en 2007-2008 illustrent surtout :</div>
+<ul class="options">
+<li><label><input type="radio" name="q17" value="a"><span class="opt-letter">a.</span>Le succès viral du message</label></li>
+<li><label><input type="radio" name="q17" value="b"><span class="opt-letter">b.</span>Le risque de l'<b>advocacy</b> publicitaire : l'entreprise est scrutée sur l'ensemble de ses pratiques</label></li>
+<li><label><input type="radio" name="q17" value="c"><span class="opt-letter">c.</span>La force du modèle Two-way Symmetric</label></li>
+<li><label><input type="radio" name="q17" value="d"><span class="opt-letter">d.</span>L'inefficacité du modèle outbound</label></li>
+</ul>
+</div>
+<div class="question reflexion" data-q="18" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q18</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Une publicité Volvo où l'on voit un enfant traverser une route et la voiture qui s'arrête grâce au système de freinage automatique mobilise principalement :</div>
+<ul class="options">
+<li><label><input type="radio" name="q18" value="a"><span class="opt-letter">a.</span>Heuristique d'autorité (expertise technique)</label></li>
+<li><label><input type="radio" name="q18" value="b"><span class="opt-letter">b.</span>Heuristique de résolution rapide (problème visible → solution) + heuristique affective</label></li>
+<li><label><input type="radio" name="q18" value="c"><span class="opt-letter">c.</span>Heuristique humoristique</label></li>
+<li><label><input type="radio" name="q18" value="d"><span class="opt-letter">d.</span>Heuristique de sympathie pure</label></li>
+</ul>
+</div>
+<div class="section">Bloc 2 · Application piégeuse (Q19-Q21)</div>
+<div class="question reflexion" data-q="19" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q19</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Une marque de luxe veut <b>changer son image</b> auprès de clients existants, mais évite tout changement comportemental. Selon Birkigt-Stadler, ce déséquilibre crée :</div>
+<ul class="options">
+<li><label><input type="radio" name="q19" value="a"><span class="opt-letter">a.</span>Une cohérence renforcée</label></li>
+<li><label><input type="radio" name="q19" value="b"><span class="opt-letter">b.</span>Une zone de tromperie — l'intention (communication) dépasse la réalité (comportement)</label></li>
+<li><label><input type="radio" name="q19" value="c"><span class="opt-letter">c.</span>Une économie budgétaire saine</label></li>
+<li><label><input type="radio" name="q19" value="d"><span class="opt-letter">d.</span>Une opportunité d'élargir la cible</label></li>
+</ul>
+</div>
+<div class="question reflexion" data-q="20" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q20</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text"><b>EcoAlf</b> doit décider entre 2 plans : Plan A (publicité massive grand public) ou Plan B (dialogue continu avec ONG, scientifiques, communautés). Selon la théorie de l'excellence (Grunig), Plan B est préférable parce que :</div>
+<ul class="options">
+<li><label><input type="radio" name="q20" value="a"><span class="opt-letter">a.</span>Il coûte moins cher</label></li>
+<li><label><input type="radio" name="q20" value="b"><span class="opt-letter">b.</span>Il est plus rapide à mettre en œuvre</label></li>
+<li><label><input type="radio" name="q20" value="c"><span class="opt-letter">c.</span>Il instaure une communication two-way symmetric, gère la légitimité à long terme et anticipe les attaques</label></li>
+<li><label><input type="radio" name="q20" value="d"><span class="opt-letter">d.</span>Il évite les médias traditionnels</label></li>
+</ul>
+</div>
+<div class="question reflexion" data-q="21" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q21</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Une entreprise pharmaceutique fait face à une critique de médecins (légitimité forte, expertise) sans pouvoir économique direct. Si elle ignore, l'urgence augmente. Sa stratégie doit être :</div>
+<ul class="options">
+<li><label><input type="radio" name="q21" value="a"><span class="opt-letter">a.</span>Ignorer car pas de pouvoir économique</label></li>
+<li><label><input type="radio" name="q21" value="b"><span class="opt-letter">b.</span>Engager un dialogue rapide pour traiter la légitimité + désamorcer l'urgence (Mitchell-Agle-Wood)</label></li>
+<li><label><input type="radio" name="q21" value="c"><span class="opt-letter">c.</span>Lancer une publicité grand public</label></li>
+<li><label><input type="radio" name="q21" value="d"><span class="opt-letter">d.</span>Attaquer les médecins en justice</label></li>
+</ul>
+</div>
+<div class="section">Bloc 3 · Application piégeuse (Q22-Q24)</div>
+<div class="question reflexion" data-q="22" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q22</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Une startup de la fintech vit une croissance explosive ; les employés sont passionnés par l'innovation, prennent des risques, expérimentent. Quelle culture CVF domine ?</div>
+<ul class="options">
+<li><label><input type="radio" name="q22" value="a"><span class="opt-letter">a.</span>Hierarchy — contrôle et processus</label></li>
+<li><label><input type="radio" name="q22" value="b"><span class="opt-letter">b.</span>Market — résultats externes</label></li>
+<li><label><input type="radio" name="q22" value="c"><span class="opt-letter">c.</span>Adhocracy — innovation, flexibilité, prise de risque</label></li>
+<li><label><input type="radio" name="q22" value="d"><span class="opt-letter">d.</span>Clan — esprit familial</label></li>
+</ul>
+</div>
+<div class="question reflexion" data-q="23" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q23</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Un journaliste reçoit 50 communiqués par jour. Il choisit de publier celui d'un labo qui annonce une rupture scientifique. C'est un exemple de :</div>
+<ul class="options">
+<li><label><input type="radio" name="q23" value="a"><span class="opt-letter">a.</span>Agenda-setting de 1<sup>er</sup> niveau (le labo influence ce sur quoi le public va penser)</label></li>
+<li><label><input type="radio" name="q23" value="b"><span class="opt-letter">b.</span>Gatekeeping (filtrage par le journaliste qui sélectionne l'information)</label></li>
+<li><label><input type="radio" name="q23" value="c"><span class="opt-letter">c.</span>Cadrage 2<sup>e</sup> niveau</label></li>
+<li><label><input type="radio" name="q23" value="d"><span class="opt-letter">d.</span>Les deux (gatekeeping + agenda-setting)</label></li>
+</ul>
+</div>
+<div class="question reflexion" data-q="24" data-type="qcm" data-subtype="reflexion">
+<span class="q-tag">Q24</span><span class="q-type reflexion">REFLEXION</span><span class="q-points">4 pts</span>
+<div class="q-text">Dans le cas <b>Barilla</b> (2013), une recommandation issue de <b>Baron (2013) nonmarket strategy</b> serait :</div>
+<ul class="options">
+<li><label><input type="radio" name="q24" value="a"><span class="opt-letter">a.</span>Continuer à vendre les pâtes sans communiquer</label></li>
+<li><label><input type="radio" name="q24" value="b"><span class="opt-letter">b.</span>Intégrer activement les enjeux sociétaux (LGBT+) dans la stratégie corporate via partenariats ONG, programmes RH, transparence — gérer l'environnement institutionnel hors marché</label></li>
+<li><label><input type="radio" name="q24" value="c"><span class="opt-letter">c.</span>Lancer une publicité TV uniquement</label></li>
+<li><label><input type="radio" name="q24" value="d"><span class="opt-letter">d.</span>Délocaliser la production</label></li>
+</ul>
+</div>
+<div class="partie"><span class="points">9 pts</span>PARTIE 3 — Question d'élaboration (1 × 9 pts)</div>
+<div class="section">Question transversale (Q25)</div>
+<div class="question elab" data-q="25" data-type="elab" data-subtype="ÉLABORATION">
+<span class="q-tag">Q25</span><span class="q-type elab">ÉLABORATION</span><span class="q-points">9 pts</span>
+<div class="q-text">Une <b>multinationale suisse du secteur alimentaire</b> est accusée par une ONG d'utiliser de l'huile de palme non durable, contribuant à la déforestation. Une vidéo dénonciatrice devient virale ; les médias relaient ; #BoycottBrand devient trending topic ; certaines grandes surfaces menacent de déréférencer les produits.
+
+<b>Élabore un plan de gestion stratégique de cette crise</b> en <b>combinant au moins 4 cadres théoriques du cours</b>. Ton plan doit couvrir :
+
+1. <b>Analyse des parties prenantes</b> (Mitchell-Agle-Wood) : qui priorise-t-on, et pourquoi ? Quelle évolution des classifications pendant la crise ?
+
+2. <b>Choix d'un modèle de communication</b> (Grunig &amp; Hunt) : pourquoi le two-way symmetric est-il la seule réponse viable ici ?
+
+3. <b>Alignement Birkigt-Stadler</b> : quelles actions concrètes pour aligner valeurs, comportements, communication, symboles dans la réponse de crise ?
+
+4. <b>KPIs Lindenmann</b> : comment mesurer le succès de la réponse aux niveaux output, out-take, outcome, institutionnel ?
+
+5. <b>Anticipation de l'agenda-setting</b> (McCombs) : comment <b>recadrer</b> les attributs négatifs (2<sup>e</sup> niveau) et construire un nouveau narratif positif ?
+
+6. <b>Stratégie interne</b> (Krone-Jablin-Putnam, perspective culturelle) : comment maintenir l'engagement des employés pendant la crise ?
+
+<b>Format attendu</b> : ~30-35 lignes structurées en paragraphes ou bullets. Cite les auteurs. Donne des actions concrètes (pas que des concepts).</div>
+<textarea rows="20" placeholder="Élabore ta réponse complète. Mobilise au moins 2-3 cadres théoriques du cours, structure en paragraphes, donne des exemples concrets."></textarea>
+<div class="hint">Combinaison de 4+ cadres théoriques. Actions concrètes. Citations des auteurs. Structure en paragraphes.</div>
+</div>
+
+
+<div class="final-section">
+<h3>🎓 Fin de l'examen — bilan</h3>
+<div class="answered-count">Réponses fournies : <span id="answered-count">0 / 25</span></div>
+<div class="final-msg">Envoie-moi tes réponses dans le chat avec ces 2 options ci-dessous, je corrige avec le barème exact (1pt contenu, 4pts réflexion, 9pts élaboration).</div>
+<div class="final-buttons">
+  <button class="btn btn-primary" id="copyBtn" onclick="copyAnswers()">📋 Copier mes réponses</button>
+  <button class="btn btn-secondary" onclick="downloadAnswers()">💾 Télécharger en .txt</button>
+</div>
+</div>
+
+<footer>
+Examen blanc Communication Stratégique · Prof. Illia · SP 2026 · UNIFR<br>
+Format réel · 60 pts · Interactif
+</footer>
+
+</div>
+
+<div class="barre">
+  <div class="barre-in">
+    <button class="reset" onclick="if(confirm('Effacer toutes tes réponses ?'))location.reload()">Recommencer</button>
+    <div class="progress"><span id="bar"></span></div>
+    <div class="score">Répondues : <span id="score">0 / 25</span></div>
+  </div>
+</div>
+
+<script>
+const EXAM_NUM = 2;
+const TOTAL_Q = 25;
+
+function checkAnswered(q) {
+  var type = q.dataset.type;
+  if (type === 'qcm') {
+    return q.querySelector('input[type=radio]:checked') !== null;
+  } else {
+    var ta = q.querySelector('textarea');
+    return ta && ta.value.trim() !== '';
+  }
+}
+
+function updateProgress() {
+  var answered = 0;
+  document.querySelectorAll('.question').forEach(function(q) {
+    if (checkAnswered(q)) {
+      answered++;
+      q.classList.add('answered');
+    } else {
+      q.classList.remove('answered');
+    }
+  });
+  document.getElementById('score').textContent = answered + ' / ' + TOTAL_Q;
+  document.getElementById('answered-count').textContent = answered + ' / ' + TOTAL_Q;
+  document.getElementById('bar').style.width = (answered / TOTAL_Q * 100) + '%';
+}
+
+document.querySelectorAll('input[type=radio]').forEach(function(r) {
+  r.addEventListener('change', updateProgress);
+});
+document.querySelectorAll('textarea').forEach(function(t) {
+  t.addEventListener('input', updateProgress);
+});
+
+function collectAnswers() {
+  var lines = [];
+  var header = '=== EXAMEN BLANC COMM STRAT ' + EXAM_NUM + ' · MES RÉPONSES ===\n';
+  header += 'Date : ' + new Date().toLocaleString('fr-CH') + '\n';
+  lines.push(header);
+
+  document.querySelectorAll('.question').forEach(function(q) {
+    var num = q.dataset.q;
+    var type = q.dataset.type;
+    var subtype = q.dataset.subtype || '';
+    var ans = '';
+
+    if (type === 'qcm') {
+      var c = q.querySelector('input[type=radio]:checked');
+      ans = c ? c.value : '[non répondu]';
+    } else {
+      var ta = q.querySelector('textarea');
+      ans = ta && ta.value.trim() ? ta.value.trim() : '[non répondu]';
+    }
+
+    var label = 'Q' + num;
+    if (subtype) label += ' [' + subtype + ']';
+    lines.push(label + '. ' + ans);
+  });
+
+  return lines.join('\n\n');
+}
+
+function downloadAnswers() {
+  var text = collectAnswers();
+  var blob = new Blob([text], {type: 'text/plain;charset=utf-8'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url;
+  a.download = 'mes_reponses_comm_strat_exam_' + EXAM_NUM + '.txt';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function copyAnswers() {
+  var text = collectAnswers();
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = document.getElementById('copyBtn');
+    btn.textContent = '✓ Copié dans le presse-papier !';
+    btn.style.background = 'var(--vert)';
+    setTimeout(function() {
+      btn.textContent = '📋 Copier mes réponses';
+      btn.style.background = '';
+    }, 2500);
+  }).catch(function() {
+    alert('Impossible de copier. Utilise plutôt « Télécharger en .txt ».');
+  });
+}
+
+updateProgress();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+---
+title: "3 · Outils : brief de campagne + Kelly grid"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+Un plan de communication commerciale = **4 étapes** (Cutlip et al., 2006). L'outil-clé est le **brief Rossiter & Percy** (cible, marque, motivation, trade-off) + 3 décisions à discuter avec l'agence (produit/usager, convoyeur, heuristique). Pour mesurer l'image : **Kelly Repertory Grid** (qualitatif projectif).
+:::
+
+## Plan de communication commerciale en 4 étapes (Cutlip et al., 2006)
+
+```
+┌─────────────────────────────────────────────────────────┐
+│ 1. ANALYSE         2. CRÉATION                          │
+│  • image marque     • Campagne traditionnelle/digitale  │
+│  • buyer persona    • Brief agence                      │
+│                                                         │
+│ 3. ACTION          4. ÉVALUATION                        │
+│  • Créativité       • N° followers                      │
+│  • Influencer       • Réputation                        │
+│  • Messages/canaux  • Ventes                            │
+└─────────────────────────────────────────────────────────┘
+```
+
+::: {.callout-important}
+**Étape 1 (Analyse)** précède toujours **2 (Création)**. Tu ne brief jamais une agence sans avoir analysé l'image existante et défini le buyer persona.
+:::
+
+## Niveau de publicité : produit ou entreprise ?
+
+| Critère | **Campagne produit** (ex: Dove hydratation 60+) | **Campagne entreprise** (ex: Dove IA Real Beauty) |
+|---|---|---|
+| Objet | Marque produit | Marque entreprise |
+| Origine | Imagination des publicitaires + études marché | **Héritage**, valeurs, croyances des membres |
+| Public cible | Clients | **Multiples parties prenantes** (clients + autres) |
+| Responsable | Resp. produit, Resp. marketing | Resp. communication, RH, marketing, **PDG** |
+| Horizon | Durée vie produit | Durée vie entreprise |
+
+::: {.callout-warning}
+## À l'examen
+La campagne Dove Real Beauty est **mixte** : à la fois produit (savon, soins) **et** entreprise (point de vue corporate). C'est ce qui la rend si puissante mais aussi risquée.
+:::
+
+## Définir le buyer persona (Pruitt & Adlin, 2006)
+
+::: {.callout-important}
+**Buyer persona** : représentation **semi-fictive** d'un client idéal, construite à partir de **données réelles** et de **recherche de marché**. Sert à mieux comprendre **besoins, comportements, expériences, objectifs** pour adapter offre/communication.
+:::
+
+### Catégories à renseigner
+
+| Catégorie | Critères | Exemple Dove IA Real Beauty |
+|---|---|---|
+| **Identité/Démographie** | Nom, âge, genre, situation familiale | Clara, F, 19 ans, célibataire, en colocation |
+| **Contexte de vie** | Lieu, éducation, profession, revenu | Urbaine (FR/BE), étudiante, revenus limités |
+| **Situation/identité** | Situation sociale, valeurs | Recherche d'**authenticité**, sensibilité à la bienveillance |
+| **Objectifs/Besoins** | Personnels, fonctionnels | Acceptation **sans se conformer**, soin hydratant valorisant |
+| **Freins/Motivations** | Douleurs, motivation profonde, émotion | Manque confiance en soi, pression sociale apparence |
+| **Recherche/Comportements** | Solutions, médias consommés | Instagram, TikTok, blogs beauté, conseils amies |
+| **Marques préférées** | — | Dove, Garnier, The Ordinary, body-positive brands |
+
+::: {.callout-tip collapse="true"}
+## En simple : humaniser le segment
+Au lieu de dire « jeunes femmes 18-25 urbaines », tu écris :
+*« Clara, 19 ans, vit en colocation, scroll TikTok le soir, veut être acceptée sans renoncer à sa singularité. »*
+Le but : que toute l'équipe pense à **une personne réelle**, pas à un segment abstrait.
+:::
+
+## Le brief Rossiter & Percy — structure officielle
+
+::: {.callout-important}
+## Format du brief (à mémoriser pour l'examen)
+1. **Pour** _______________ (cible — buyer persona),
+2. **[marque]** c'est la marque du/de _______________ (intérêt buyer persona),
+3. **Qui** :
+   - **(a) ne met pas l'accent** sur _______________ (motivation **pas unique**)
+   - **(b) qui doit mentionner** _______________ (motivation **unique**)
+   - **(c) omet (trade-off)** _______________ (l'avantage intérieur que la marque ne donne pas)
+:::
+
+### Exemple Brief Dove (Real Beauty)
+
+> **« Pour** les jeunes filles/femmes qui essaient d'être différentes des autres mais en même temps acceptées par les autres (et celles dont le manque de confiance en soi et l'anxiété liée à l'apparence les empêchent de donner le meilleur d'elles-mêmes), **Dove** est une marque de produits de beauté (soin de la peau), **qui ne met pas l'accent** sur l'importance de prendre soin de soi (de la propre apparence), **mais qui doit mentionner** qu'il faut échapper à la pression sociale et au malaise créé par le sentiment d'être moche, non accepté et faible, **qui omet (trade-off)** l'ancienne idée que les femmes sont belles seulement quand elles sont maigres, jeunes, parfaites (comme les mannequins). »
+
+### Identifier l'avantage (Benefit)
+
+| Type d'avantage | Définition | Exemple Dove |
+|---|---|---|
+| **Fonctionnel** | Attributs physiques du produit | Hydrate sans rendre parfait |
+| **Émotionnel** | Récompense ressentie (subjective) | Se sentir bien, acceptée, forte |
+| **Motivation** | **Raison fondamentale** pour laquelle le client veut le produit | Échapper à la pression sociale du « moche/faible » |
+
+## Les 3 choses à discuter avec l'agence
+
+```
+        A. Focus PRODUIT vs USAGER
+                  │
+                  ▼
+         B. Convoyeur (vecteur symbolique)
+                  │
+                  ▼
+         C. Heuristiques publicitaires
+```
+
+### A. Focus Produit-héros vs Usager-héros
+
+| Approche | Caractéristique | Exemple |
+|---|---|---|
+| **Produit-héros** (Hero Product) | Le produit est central, mis en scène, valorisé esthétiquement | Apple, Coca-Cola classique |
+| **Usager-héros** (Hero Persona) | L'usager est central — le produit s'efface au service de la transformation | Dove Real Beauty, Nike (athlètes) |
+
+### B. Le convoyeur (vecteur symbolique)
+
+::: {.callout-important}
+**Convoyeur** = élément **symbolique ou visuel** qui transmet de façon **indirecte** le message ou la valeur centrale de l'annonce.
+
+Le convoyeur **n'est pas le message** lui-même — il **oriente l'interprétation** vers le sens souhaité, via métaphore, image, objet, mise en scène.
+:::
+
+### Les 5 critères d'un bon convoyeur
+
+1. **Maintient l'attention**.
+2. **Facile à reconnaître**.
+3. **Curieux** (loin du produit lui-même).
+4. **Message clé associé** au convoyeur.
+5. **Pas de conflits d'association** (ne pas évoquer involontairement autre chose).
+
+**Exemples** : Fortis « Life is a curve » (courbe = vie) ; Nina Ricci parfum (la pomme).
+
+### C. Les heuristiques publicitaires
+
+::: {.callout-important}
+**Heuristique** = **raccourci mental** que les gens utilisent pour former des jugements / prendre des décisions.
+
+En anglais, on parle d'**« advertising appeals »** (Rossiter & Percy, 1997).
+:::
+
+#### Pourquoi les heuristiques fonctionnent : modèle ELM (Petty & Cacioppo, 1986)
+
+| Niveau d'élaboration | Route | Quand ? | Message efficace |
+|---|---|---|---|
+| **Élaboration forte** | **Route centrale** | Je suis **déjà intéressé** par l'achat (voiture XY). J'écoute attentivement. | Message **informatif** (« processing careful »), data, args |
+| **Élaboration faible** | **Route périphérique** | Je ne suis pas encore intéressé. La pub passe en fond. | Message **persuasif** avec **heuristique** (cue) (« processing not careful ») |
+
+::: {.callout-tip collapse="true"}
+## En simple — ELM
+- Quand tu es **motivé** à réfléchir, tu juges sur le **fond** (faits, prix, qualités) → route centrale.
+- Quand tu es **distrait**, tu juges sur **la forme** (couleur, célébrité, émotion) → route périphérique.
+- Les pubs grand public visent souvent la **route périphérique** car la majorité du public est passive.
+:::
+
+#### Les heuristiques jouent sur le biais cognitif
+
+Les heuristiques exploitent le **cadrage** (framing) des informations. Elles conduisent à une décision qui **s'écarte de l'objectivité rationnelle** — mais c'est exactement le but de la pub.
+
+### Typologie des heuristiques publicitaires
+
+| Heuristique | Mécanisme | Exemple |
+|---|---|---|
+| **Témoignage client** | Preuve sociale — « d'autres ont testé, donc bien pour moi » | Dentifrice testé par 9/10 dentistes |
+| **Personne célèbre** | Autorité/expertise — « si elle l'utilise, ça doit être bien » | George Clooney → Nespresso |
+| **Recherche de statut** | Aspiration sociale — « ce produit me donne meilleur statut » | Voitures premium, montres |
+| **Émotion (slice of life)** | Affectif — « je ressens, donc je fais confiance » | Pub assurance vie, famille |
+| **Problème visible qui disparaît** | Résolution rapide — « le bénéfice est clair » | Tâche enlevée, douleur soulagée |
+| **Humoristique** | Sympathie — « ça me fait rire, donc je retiens » | Pub Old Spice, Geico |
+
+## Mesurer l'image — 2 méthodes
+
+| Méthode | Type | Logique |
+|---|---|---|
+| **Questionnaire (échelle attitude)** | Quantitative | Image = somme équilibrée d'attributs jugés sur **Likert 1-7** ou **différentiel sémantique d'Osgood** |
+| **Kelly Repertory Grid (KRG)** | **Qualitative**, **projective** | Image = **structure cognitive** révélée par comparaisons |
+
+### Questionnaire — Échelles d'attitude
+
+- Likert (1-5 ou 1-7) : « D'accord / Pas d'accord » sur des attributs.
+- Osgood (différentiel sémantique) : Désagréable ___ : ___ : ___ Agréable.
+- **Attributs déterminés par recherche préliminaire** (entretiens leaders/cibles).
+- **Point fort** : comparaison dans le temps + **benchmarking** (si on inclut concurrents).
+
+### Kelly Repertory Grid (KRG) — Kelly (1955)
+
+::: {.callout-important}
+## Principe
+Le KRG révèle les **dimensions cognitives** que les répondants utilisent **spontanément** pour distinguer les entreprises. C'est une **méthode projective qualitative** (pas d'attributs imposés).
+:::
+
+#### Mise en œuvre (3 étapes)
+
+1. Le chercheur présente **3 éléments à la fois** (triade) sur des **fiches**.
+2. Le répondant doit **« préciser en quoi 2 cartes sont similaires, et donc différentes de la 3ème »** (Fransella & Bannister, 1977).
+3. **7 à 10 triades** sont présentées au total.
+
+#### Analyse — Construct vs Contrast
+
+| Concept | Définition |
+|---|---|
+| **Construct** | Ce qui **réunit** 2 cartes (similarité) |
+| **Contrast** | Ce qui **distingue** la 3ème carte (différence) |
+
+Chaque élément est ensuite **noté sur une échelle** (ex: 1-4) :
+- Rien (pas construct)
+- ( ) Quelque peu
+- (x) Modérément
+- X Beaucoup
+
+#### Exemple — Triade Dove communication
+
+Cartes : « Dove social media campaign », « Nivea strength in numbers », « L'Oréal Diversity ».
+
+Question : **« En quoi 2 d'entre elles sont similaires et donc différentes de la 3ème ? »**
+
+Réponse possible : *« Dove et Nivea mettent l'accent sur la **santé mentale individuelle**, alors que L'Oréal Diversity met l'accent sur la **diversité collective**. »*
+
+→ Construct = santé mentale ; Contrast = pas d'accent santé mentale.
+
+::: {.callout-tip collapse="true"}
+## Pourquoi le KRG est si fort
+Tu ne **suggère** pas les attributs — tu **découvres** ceux que le public utilise spontanément. C'est essentiel pour **éviter l'ethno-centrisme** du chercheur (ne pas projeter ses propres catégories).
+:::
+
+::: {.callout-warning}
+## Piège examen
+- Questionnaire = **quantitatif** (statistiques).
+- Kelly grid = **qualitatif projectif** (structure cognitive).
+**Ne pas confondre.**
+:::
+
+::: {.callout-note}
+## Récapitulatif Ch.3 — Outils
+- Plan en **4 étapes** (Cutlip et al., 2006) : Analyse → Création → Action → Évaluation
+- **Niveau** publicité : produit (durée vie produit) vs entreprise (durée vie entreprise)
+- **Buyer persona** (Pruitt & Adlin, 2006) : humaniser le segment via 7 catégories
+- **Brief Rossiter & Percy** : Pour [cible] / [marque] / pas-accent / mention / trade-off
+- **3 choses agence** : produit/usager · convoyeur · heuristique
+- **5 critères convoyeur** : attention, reconnaissable, curieux, message-associé, pas-conflit
+- **ELM (Petty & Cacioppo, 1986)** : route centrale (élab. forte) vs périphérique (élab. faible)
+- **6 heuristiques** : témoignage, célébrité, statut, émotion, problème visible, humour
+- **Mesure image** : questionnaire quanti (Likert/Osgood) vs Kelly grid quali (construct/contrast, 7-10 triades)
+:::

@@ -1,0 +1,183 @@
+---
+title: "2 · Publicité (traditionnelle, digitale, influenceurs)"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+La publicité est de la **persuasion indirecte** (Rossiter & Percy, 1997). Deux modèles coexistent : **outbound** (entreprise pousse vers client) et **inbound** (client est attiré vers entreprise via contenu, influenceurs, CGU). Le digital ouvre la porte aux **influenceurs** (5 types Campbell & Farrell) et à des **risques éthiques** (4 catégories).
+:::
+
+## Définir la publicité
+
+| Auteur | Définition |
+|---|---|
+| **Garcia Uceda (2001)** | Processus de communication **impersonnel et contrôlé** qui, via les médias, vise à faire connaître un produit/service/idée pour **informer ou influencer l'achat**. |
+| **Scotti (2006)** | **Accélérateur de la notoriété** de marque — relie marque et consommateur, facilite le choix. |
+| **Rossiter & Percy (1997)** | Type de **persuasion indirecte** basée sur l'information ou l'attrait émotionnel, créant une représentation mentale qui conduit à l'achat. |
+
+::: {.callout-important}
+## À retenir pour l'examen
+La publicité = **persuasion indirecte** (≠ vente directe). Elle agit sur **la représentation mentale** du produit dans l'esprit du consommateur, pas sur une décision immédiate d'achat.
+:::
+
+## Les 2 modèles publicitaires
+
+### Modèle traditionnel (outbound — sortant)
+
+```
+ENTREPRISE  ────→  Produit/Marque  ────→  CLIENT
+            (messages promo, pubs)
+```
+
+- **Stratégie outbound** : push, marketing sortant.
+- Dirigée par les spécialistes de **communication commerciale** (marketing).
+- L'entreprise **envoie** des messages promotionnels et publicitaires.
+- **Elle va chercher** le client, **pousse** vers l'achat.
+- Contenu : exprime les « **plus** » du produit et l'image pour influencer l'image.
+- **Canaux** : TV, radio, presse, affichage, flyers, démarchage.
+
+::: {.callout-tip collapse="true"}
+## Métaphore limonade (outbound)
+- Crier dans la rue : « Hé, limonade fraîche ! » (TV/radio)
+- Stand avec grande pancarte : « Meilleure limonade ! » (flyers)
+- Porte-à-porte : « Voulez-vous acheter ? » (mailing)
+:::
+
+### Modèle digital (inbound — entrant)
+
+```
+ENTREPRISE  ←──── Produit/Marque ←──── CLIENT
+            (contenu, influenceur)     (intérêt)
+```
+
+- **Stratégie inbound** : pull, marketing entrant.
+- L'entreprise développe du **contenu** pour **susciter l'intérêt** et **appâter** le consommateur.
+- **C'est le client qui va chercher** l'entreprise.
+- La publicité **attire** les clients déjà intéressés (influenceurs, Google Ads ciblées).
+- Communication **bidirectionnelle** (deux sens).
+- Axée sur le consommateur + sa production de **Contenu Généré par Utilisateurs (CGU/UGC)**.
+
+::: {.callout-tip collapse="true"}
+## Métaphore limonade (inbound)
+- Banderole colorée + site web bien référencé (SEO)
+- Pub payante Google Ads / Instagram (CPC)
+- Payer un **micro-influenceur** dans la cible
+- Laisser les clients **filmer** et partager leur expérience
+:::
+
+::: {.callout-warning}
+## Question type examen
+« Le cas Dove Real Beauty 2014 (#selfie) illustre quel modèle ? »
+→ Modèle **digital/inbound** : Dove invite les utilisateurs à produire du **CGU** (selfies).
+:::
+
+## Contenu Généré par Utilisateurs (CGU / UGC)
+
+::: {.callout-important}
+**Définition (Zhang et al., 2022)** : ensemble de contenus (images, vidéos, posts, audio) **créés par les utilisateurs** pour être diffusés.
+
+Une entreprise peut **solliciter** la production de CGU **ou** il peut se développer **spontanément**, sans contrôle de l'entreprise sur le contenu.
+:::
+
+**Exemples Dove** :
+- 2014 « Redefine Beauty » (#selfie) — invitation à poster des selfies.
+- 2016 « My Beauty My Say » — femmes inspirantes partagent leur histoire.
+- 2024 « The Code » — invitation à co-construire la vision IA de la beauté.
+
+**Double tranchant du CGU** :
+- Avantages : authenticité, faible coût, viralité, communauté.
+- Risques : **parodies** (Dove 2007-2008), perte de contrôle, dénaturation du message.
+
+## Les influenceurs — typologie Campbell & Farrell (2020)
+
+| Catégorie | Followers | Influence | Coût |
+|---|---|---|---|
+| **Célébrités** | Millions | Aspirationnelle (acteurs, sportifs) | Très élevé |
+| **Méga-influenceurs** | > 1 M | Large, peu ciblée | Élevé |
+| **Macro-influenceurs** | 100 K – 1 M | Communauté thématique large | Moyen-élevé |
+| **Micro-influenceurs** | 10 K – 100 K | **Niche engagée**, forte authenticité | Moyen |
+| **Nano-influenceurs** | < 10 K | Très ciblée, **proximité personnelle** | Faible |
+
+::: {.callout-important}
+## Règle anti-piège (Ren et al., 2023)
+Se fier **uniquement au nombre de followers est trompeur** : cela ne reflète que la **portée**, pas la **véritable influence**.
+
+**De Veirman et al. (2017)** : un trop grand nombre de followers peut **nuire à l'authenticité** (perception de chasse aux contrats commerciaux).
+:::
+
+## Informateurs vs divertisseurs (McCracken 1989 ; Ren et al. 2023)
+
+| Critère | **Informateurs** (informers) | **Divertisseurs** (entertainers) |
+|---|---|---|
+| **Rôle** | Expert | Connecteur émotionnel |
+| **Contenu** | Informations utilitaires, techniques | Personnel (vie, routines, expériences) |
+| **Mécanisme de persuasion** | Crédibilité d'expert | Similitude d'identité, connexion personnelle |
+| **Valeur offerte** | **Utilitaire** (apprendre, choisir) | **Hédonique** (s'amuser, rêver) |
+| **Exemple** | Tech reviewer, nutritionniste | Lifestyle, beauté quotidienne, gaming |
+
+::: {.callout-warning}
+## Piège examen
+On peut combiner les deux : un micro-influenceur beauté qui **explique scientifiquement** (informateur) un produit **et raconte sa routine matinale** (divertisseur). Mais en général une logique **domine**.
+:::
+
+## Risques éthiques de la communication digitale
+
+Modèle basé sur Yildirim et al. (2021) et Strycharz & Duivenvoorde (2021), 4 piliers :
+
+| Risque | Définition | Exemple |
+|---|---|---|
+| **Honnêteté** | Information trop persuasive, **quasi-manipulative**, dissimulation des partenariats commerciaux | Influenceur qui ne mentionne pas qu'il est payé |
+| **Autonomie** | Dépendance à la publicité, **micro-ciblage** qui réduit le libre choix | Algorithmes qui exploitent vulnérabilités (achat compulsif) |
+| **Justice** | **Stéréotypes** et **discrimination** (genre, race, corps, âge) | Mannequins toujours blancs / maigres |
+| **Non-malfaisance** | Promouvoir des **habitudes** ou **comportements nuisibles** | Régimes extrêmes, gambling, fast-fashion |
+
+::: {.callout-tip collapse="true"}
+## En simple
+Quand tu communiques en digital tu peux blesser de 4 manières :
+1. Tu **mens** (ou caches la vérité).
+2. Tu rends les gens **dépendants** ou les manipules.
+3. Tu **discrimines** sans le vouloir.
+4. Tu **encourages** des comportements qui font du mal.
+Une bonne campagne doit éviter les 4.
+:::
+
+## Publicité « advocacy » — engagement social
+
+::: {.callout-important}
+La **publicité advocacy** = l'entreprise prend **publiquement position** sur un enjeu social/environnemental (Dove → Real Beauty / Anti-IA ; Patagonia → environnement ; Ben & Jerry's → justice sociale).
+:::
+
+**Logique** : transformer la marque en **« marque avec un point de vue »** (brand with a point of view).
+
+**Le risque** :
+- Engagement public = **scrutiny accrue** : l'entreprise sera scrutée dans **toutes ses autres activités**.
+- Si la prise de position ne correspond pas aux pratiques → accusations de **woke-washing**, **greenwashing**, **purpose-washing**.
+- Cas Dove : critiqué parce que sa maison mère **Unilever** détient **Axe** (publicités sexualisées contraires à Real Beauty).
+
+::: {.callout-warning}
+## Le dilemme advocacy
+« C'est un **risque à prendre** » (slide 25 du cours). Soit l'entreprise reste neutre et perd en différenciation, soit elle s'engage et expose ses failles.
+:::
+
+## Synthèse Bloc 1 — Publicité
+
+| Concept | Auteur clé | Mot-clé |
+|---|---|---|
+| Définition pub | Rossiter & Percy 1997 | Persuasion indirecte |
+| Outbound | — | Push, traditionnel |
+| Inbound | — | Pull, digital, CGU |
+| Typologie influenceurs | Campbell & Farrell 2020 | 5 niveaux |
+| Informateur/divertisseur | McCracken 1989, Ren 2023 | Utilitaire vs hédonique |
+| Risques digitaux | Yildirim 2021 | 4 risques éthiques |
+| Advocacy | — | Marque avec point de vue |
+
+::: {.callout-note}
+## Récapitulatif Ch.2 — Publicité
+- **2 modèles** : outbound (push, traditionnel) vs inbound (pull, digital, bidirectionnel)
+- **CGU** = contenu utilisateur, sollicité ou spontané
+- **5 catégories d'influenceurs** (Campbell & Farrell) : célébrités → méga → macro → micro → nano
+- **2 types** : informateurs (utilitaires, experts) vs divertisseurs (hédoniques, lifestyle)
+- **Followers ≠ influence** (Ren et al., De Veirman et al.)
+- **4 risques éthiques** : honnêteté, autonomie, justice, non-malfaisance
+- **Advocacy** = marque avec point de vue = risque assumé (scrutiny totale)
+:::

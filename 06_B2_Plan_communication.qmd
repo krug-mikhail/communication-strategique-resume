@@ -1,0 +1,189 @@
+---
+title: "5 · Plan de communication (objectifs, messages, KPIs)"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+Un plan de communication non commerciale = **4 étapes** : **analyse**, **objectifs** (Hallahan, 2014), **stratégies de message** (Werder, 2014), **évaluation** (Lindenmann, 2006). L'évaluation se fait sur **3-4 niveaux de KPIs** : OUTPUT → OUT-TAKE → OUTCOME → Institutionnel.
+:::
+
+## Structure d'un plan en 4 étapes (cadre Smith / Cutlip)
+
+```
+1. ANALYSE      2. OBJECTIFS      3. MESSAGE       4. ÉVALUATION
+   • situation     • Hallahan        • Werder          • Lindenmann
+   • PP            • SMART           • tonalité        • OUTPUT
+   • problème      • niveaux         • canaux          • OUT-TAKE
+                                                       • OUTCOME
+```
+
+::: {.callout-important}
+## Smith — Strategic Planning for PR
+Modèle phare en planification RP (Smith, 2017) :
+- **Formative research** (analyser)
+- **Strategy** (définir objectifs/audience)
+- **Tactics** (messages, canaux, calendrier)
+- **Evaluative research** (mesurer)
+
+→ chaque étape suivante **dépend** des résultats de la précédente.
+:::
+
+## Étape 1 — Analyse
+
+Avant tout plan :
+- **Audit de communication** : que dit-on aujourd'hui ? que reçoit-on ?
+- **Analyse des parties prenantes** (voir Ch.4 : Mendelow + Mitchell-Agle-Wood).
+- **SWOT communication** : forces/faiblesses internes + opportunités/menaces externes.
+- **Diagnostic du problème** : quel **gap** entre réalité et perception ?
+
+## Étape 2 — Définir les objectifs : typologie Hallahan (2014)
+
+::: {.callout-important}
+## 5 types d'objectifs de communication (Hallahan, 2014)
+Hallahan propose une **hiérarchie progressive** d'objectifs :
+
+| Niveau | Objectif | Question | Exemple |
+|---|---|---|---|
+| **1. Awareness** | **Éveiller attention** | Notre public sait-il qu'on existe ? | Faire émerger un sujet dans l'agenda public |
+| **2. Information** | **Informer** | Notre public comprend-il les enjeux ? | Expliquer la traçabilité plastique chez EcoAlf |
+| **3. Education / Persuasion** | **Persuader, changer d'attitude** | Adhère-t-il au point de vue ? | Campagne #StopFastFashion |
+| **4. Behavioral engagement** | **Encourager l'action** | Agit-il (achat, signature, partage) ? | Mobilisation pour signature pétition |
+| **5. Advocacy / Mobilization** | **Rallier autour de la cause** | Devient-il ambassadeur ? | Influencer-employee, brand activism |
+:::
+
+::: {.callout-warning}
+## Règle SMART
+Tout objectif doit être : **Spécifique, Mesurable, Atteignable, Réaliste, Temporel.**
+
+Mauvais : « augmenter la notoriété ». Bon : « passer de 35% à 50% de top-of-mind d'ici 6 mois sur la cible 18-25 urbaine. »
+:::
+
+## Étape 3 — Stratégies de messaging : Werder (2014)
+
+::: {.callout-important}
+## 4 stratégies de message (Werder, 2014)
+Werder distingue **4 grandes stratégies** selon l'objectif et la nature du public.
+
+| Stratégie | Logique | Quand l'utiliser ? |
+|---|---|---|
+| **1. Informative** | Diffuser des **faits objectifs**, sans manipulation | Public peu informé, sujet technique |
+| **2. Argumentation** | Donner des **raisons logiques** appuyées par preuves | Public sceptique, sujet contesté |
+| **3. Persuasion** | Mobiliser l'**émotion**, l'**adhésion** à des valeurs | Public à mobiliser, advocacy |
+| **4. Dialogique** | **Échanger**, co-construire avec le public | Public actif, sujet sensible |
+:::
+
+::: {.callout-tip collapse="true"}
+## En simple
+- **Informative** = je t'apprends. (cours, communiqué, FAQ)
+- **Argumentation** = je te démontre. (white paper, op-ed)
+- **Persuasion** = je te convaincs émotionnellement. (campagne advocacy)
+- **Dialogique** = on parle ensemble. (table ronde, focus group, dialogue ONG)
+:::
+
+::: {.callout-warning}
+## Lien avec Grunig
+- Stratégies 1-3 = **two-way asymmetric** (l'organisation pilote).
+- Stratégie 4 (dialogique) = **two-way symmetric** (vraie réciprocité).
+:::
+
+### Tonalité et canaux
+
+| Choix | Question |
+|---|---|
+| **Tonalité** | Formelle / engagée / émotionnelle / pédagogique / militante ? |
+| **Canaux** | Médias traditionnels / sociaux / événements / face-à-face / influenceurs ? |
+| **Calendrier** | Phase d'annonce / déploiement / réponse aux réactions ? |
+| **Porte-parole** | CEO / experts / employés / ambassadeurs externes ? |
+
+## Étape 4 — Évaluation : Lindenmann (2006)
+
+::: {.callout-important}
+## Pyramide de Lindenmann — 3 niveaux + 1
+Lindenmann (2006) propose **4 niveaux de KPIs** organisés en **pyramide** :
+
+```
+                 ┌─────────────────┐
+                 │ INSTITUTIONNEL  │  Impact organisationnel (long terme)
+                 └─────────────────┘
+              ┌────────────────────────┐
+              │       OUTCOME           │  Changement attitude/comportement
+              └────────────────────────┘
+          ┌─────────────────────────────────┐
+          │           OUT-TAKE              │  Attention, mémorisation
+          └─────────────────────────────────┘
+       ┌───────────────────────────────────────┐
+       │              OUTPUT                   │  Production (publications, reach)
+       └───────────────────────────────────────┘
+```
+:::
+
+### Les 4 niveaux en détail
+
+| Niveau | Définition | Exemples de KPIs |
+|---|---|---|
+| **1. OUTPUT** | Mesures de **production** (ce que tu as **émis**) | Nombre de communiqués, articles, posts publiés ; reach, impressions, viewers |
+| **2. OUT-TAKE** | **Attention** et **mémorisation** par le public | Recall (rappel), recognition, taux de clic, taux d'engagement |
+| **3. OUTCOME** | **Changement** d'attitude / de comportement / d'opinion | Évolution de l'image (avant/après), intention d'achat, mobilisation effective |
+| **4. INSTITUTIONNEL** | Impact **organisationnel** durable | Réputation, license to operate, parts de marché, ventes, contrats, regulations |
+
+::: {.callout-warning}
+## Le piège classique
+La plupart des plans de comm s'arrêtent au **niveau OUTPUT** (« on a publié 50 posts ») — mais ça ne mesure **pas le succès**. Le vrai succès se mesure au **niveau OUTCOME** (changement réel) et **INSTITUTIONNEL** (effet sur la performance globale).
+:::
+
+### Exemples Dove (avant/après)
+
+| Niveau | KPI Dove Real Beauty |
+|---|---|
+| OUTPUT | Vidéo « Real Beauty Sketches » publiée → 163 M de vues |
+| OUT-TAKE | Recall de la campagne, partages spontanés |
+| OUTCOME | Évolution de l'image (mesurée via Kelly grid / Likert) |
+| INSTITUTIONNEL | +700% de ventes sur 10 ans, repositionnement durable |
+
+## Tableau récapitulatif : aligner objectifs, message, évaluation
+
+| Objectif (Hallahan) | Stratégie message (Werder) | KPI principal (Lindenmann) |
+|---|---|---|
+| Awareness | Informative | OUTPUT (reach, impressions) |
+| Information | Informative + argumentation | OUT-TAKE (recall, comprehension) |
+| Persuasion | Argumentation + persuasion | OUTCOME (changement attitude) |
+| Engagement | Persuasion + dialogique | OUTCOME (action, partage) |
+| Advocacy / Mobilization | Dialogique + persuasion | INSTITUTIONNEL (mobilisation, ralliement) |
+
+::: {.callout-tip collapse="true"}
+## En simple — workflow
+1. Tu analyses (Ch.4).
+2. Tu choisis **un objectif** (Hallahan) — soit informer, soit changer, soit mobiliser.
+3. Tu choisis **la stratégie de message** qui correspond (Werder).
+4. Tu choisis **un KPI au bon niveau** (Lindenmann) — pas juste OUTPUT.
+:::
+
+## Cas EcoAlf — application
+
+| Étape | Choix EcoAlf |
+|---|---|
+| **Analyse** | PP critiques : pêcheurs, ONG, régulateurs, consommateurs |
+| **Objectif Hallahan** | Niveau 4-5 : engagement comportemental + advocacy |
+| **Stratégie Werder** | **Dialogique** (avec pêcheurs/ONG) + **persuasive** (consommateurs) |
+| **KPI Lindenmann** | OUTCOME (achat conscient) + INSTITUTIONNEL (license to operate UE) |
+
+## Pièges fréquents
+
+::: {.callout-warning}
+## Erreurs à éviter à l'examen
+1. **Confondre OUTPUT et OUTCOME** : publier ≠ réussir.
+2. **Choisir une stratégie persuasive** pour un public **already active** → conflit (mieux : dialogique).
+3. **Ignorer la phase d'évaluation** dans le plan.
+4. **Objectifs non SMART** (« sensibiliser » sans cible ni horizon).
+5. **Oublier d'aligner** objectif Hallahan, stratégie Werder, KPI Lindenmann.
+:::
+
+::: {.callout-note}
+## Récapitulatif Ch.5 — Plan de communication
+- **Plan 4 étapes** : analyse → objectifs → stratégie/message → évaluation (Smith)
+- **5 objectifs Hallahan (2014)** : awareness → information → persuasion → engagement → advocacy
+- **4 stratégies Werder (2014)** : informative / argumentation / persuasion / dialogique
+- **Pyramide Lindenmann (2006)** : OUTPUT (production) → OUT-TAKE (attention) → OUTCOME (changement) → INSTITUTIONNEL (impact org)
+- **Alignement** : objectif + stratégie + KPI doivent former un **système cohérent**
+- **Cas EcoAlf** : objectif 4-5 + stratégie dialogique + KPI outcome/institutionnel
+:::

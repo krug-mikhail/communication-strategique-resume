@@ -1,0 +1,192 @@
+---
+title: "1 · Image d'entreprise (modèle Birkigt-Stadler)"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+L'**image d'entreprise** se forme à partir d'une **identité forte** (valeurs + communication + comportements + symboles) = modèle **Birkigt & Stadler (1986)**. Le cas **Dove** illustre les 4 piliers via la campagne Real Beauty.
+:::
+
+## Définitions : qu'est-ce qu'une image ?
+
+| Auteur·e | Définition |
+|---|---|
+| Lemmink et al. (2003) | Associations créées à partir de l'**expérience personnelle**, du **bouche-à-oreille**, de la **publicité**, de la **promotion**. |
+| Bolger (1959), Spector (1961) | Construction **multidimensionnelle**. |
+| Bromley (1993), Davies & Chun (2012) | Somme des **impressions** des parties prenantes. |
+| Gray & Balmer (1998) | **Image mentale** dans l'esprit du public — ce qui vient à l'esprit quand on voit/entend parler de l'entreprise. |
+| Cornelissen (2000) | **Réseau de significations** stockées dans la mémoire, d'une évaluation **holistique** à **élaborée**. |
+| Grunig (1993) | Impression créée à un moment et à un **niveau d'abstraction** particuliers. |
+
+::: {.callout-tip collapse="true"}
+## En simple
+L'image n'est PAS ce que l'entreprise pense d'elle-même. L'image est ce que **les publics voient et ressentent** quand on évoque l'entreprise. Elle est **construite progressivement** dans la mémoire des publics par toutes les interactions (pubs, expériences, bouche-à-oreille, médias, comportements).
+:::
+
+## Le modèle Birkigt & Stadler (1986) — incontournable
+
+> *« La présentation de soi qu'une entreprise planifie et réalise en interne vers le monde extérieur, et qui se réfère à une **philosophie d'entreprise** convenue. »*
+
+L'identité d'entreprise se construit avec **4 piliers** qui, ensemble, génèrent l'image :
+
+```
+        IDENTITÉ D'ENTREPRISE
+   ╔════════════════════════════╗
+   ║   VALEURS                  ║
+   ║   (qui nous voulons être)  ║
+   ╠════════════════════════════╣
+   ║   COMPORTEMENTS            ║   →   IMAGE
+   ║   (ce que nous faisons)    ║       D'ENTREPRISE
+   ╠════════════════════════════╣
+   ║   COMMUNICATION            ║
+   ║   (publicité, RP…)         ║
+   ╠════════════════════════════╣
+   ║   SYMBOLES                 ║
+   ║   (logo, design)           ║
+   ╚════════════════════════════╝
+```
+
+::: {.callout-warning}
+## Attention : l'image peut aussi être influencée par
+- Les **concurrents** (positionnement comparatif)
+- Les **médias** (news, cadrage)
+- Le **bouche-à-oreille** (online et offline)
+
+Mais ce cours se concentre sur l'image construite **par une stratégie d'identité forte** au sein de l'entreprise.
+:::
+
+## Pilier 1 — Les valeurs
+
+::: {.callout-important}
+**Définition (Albert & Whetten, 1985)** : éléments perçus comme **centraux, distinctifs et durables** pour l'organisation. C'est savoir « **QUI nous voulons être** » en tant qu'organisation.
+:::
+
+Les valeurs :
+- Sont des **croyances individuelles** des dirigeants qui motivent l'action.
+- **Signalent l'identité** souhaitée.
+- Émergent du **modèle personnel** de croyances des managers sur le futur souhaitable.
+- Décrivent les **principes fondamentaux** auxquels l'entreprise se conformera **quelle que soit la situation**.
+
+**Règle pratique** : **3-5 valeurs maximum**, sinon difficile à gérer.
+
+### Niveau produit vs niveau entreprise
+
+| Niveau | Exemple Dove |
+|---|---|
+| **Produit** | Hydratation efficace, dermo-tested, mild |
+| **Entreprise** | Diversité, inclusion, real beauty, anti-stéréotypes |
+
+De plus en plus, les entreprises choisissent des valeurs qui reflètent un **véritable point de vue sur les enjeux sociaux** (advocacy). C'est risqué mais différenciant.
+
+::: {.callout-tip collapse="true"}
+## Cas Dove : campagne Real Beauty (depuis 2006)
+- **Valeurs mises en avant** : diversité, inclusion, refus des stéréotypes irréalistes de beauté.
+- **2024 — The Code campaign + IA** : Dove cherche à comprendre comment son concept de Real Beauty peut influencer la production d'images générées par IA. *Quelle vision de la beauté voulons-nous transmettre à l'IA ?*
+- Dove s'engage à **ne pas utiliser de mannequins générés ou retouchés par IA**.
+:::
+
+## Pilier 2 — La communication (publicité + influenceurs)
+
+La communication transmet activement les valeurs au public via :
+- **Publicité produit** ou **corporate**
+- **Influenceurs** et contenu généré par utilisateurs
+- **Médias sociaux**
+
+(Voir le [chapitre Publicité](03_B1_Publicite.html) pour le détail.)
+
+## Pilier 3 — Les comportements
+
+::: {.callout-important}
+## Principe central
+Il faut un **accord entre intention** (communication) **et réalité** (comportement). Sinon, la communication devient **trompeuse**.
+
+```
++ Communication (intention)
+       │
+       │  ZONE TROMPERIE   ZONE COHÉRENCE
+       │  (publicité       (intention =
+       │   exagérée)        réalité)
+       │
+       │  ZONE GHOST       ZONE ACTION
+       │  (rien dit,       (peu de pub,
+       │   rien fait)       mais actions)
+       │
+- Identité réelle (réalité)
+```
+
+→ Certaines marques se font **sans publicité** mais par leurs comportements (sponsoring, lobbying, flagship stores).
+:::
+
+### Comportements qui communiquent
+
+| Type | Exemple |
+|---|---|
+| **Sponsoring** | Marque visible aux événements (sport, culture) |
+| **Lobbying** | Influence politique discrète |
+| **Espaces** (flagship stores) | Dove flagship en Allemagne pour Self Esteem campaign |
+| **Produit lui-même** | Tesla, Apple — le produit communique l'identité |
+
+### Marques sans publicité vs avec publicité intensive (Ries & Ries, 2003)
+
+| Publicité intensive | Peu de publicité |
+|---|---|
+| Coca-Cola, McDonald's, Chevrolet, AT&T, General Motors | Microsoft, Linux, Red Bull, Zara |
+
+→ **Aujourd'hui, de nombreuses marques se construisent par leurs comportements** : Red Bull = sponsoring extrême ; Zara = espaces de vente ; Tesla = produit + tweets Musk.
+
+## Pilier 4 — Les symboles
+
+::: {.callout-important}
+**Définition** : un **signe symbolique** est un symbole dont le seul aspect suffit à évoquer le phénomène représenté. C'est une **représentation tangible d'une réalité abstraite**.
+:::
+
+Les symboles :
+- Communiquent **rapidement** (au premier coup d'œil)
+- Suscitent des **émotions**
+- Transmettent des **messages forts**
+
+### Quand un symbole est-il **bien utilisé** ?
+
+1. Il **exprime les valeurs** d'identité.
+2. Il est **en ligne avec l'histoire** du produit / de la marque.
+3. Il apparaît **de façon cohérente et répétitive** dans tous les produits, espaces, publicités, publications.
+
+::: {.callout-tip collapse="true"}
+## Le symbole de Dove
+**L'oiseau doré** = une **colombe**, symbole traditionnel de **paix, pureté, douceur, amour**. Correspond aux valeurs de Dove (soin de la santé et de la beauté, real beauty, douceur).
+
+→ Symbole **bien utilisé** : cohérent avec les valeurs, présent partout (produits, pubs, flagship), invariable depuis des décennies.
+:::
+
+## Cas Dove — questions de l'examen-type
+
+::: {.callout-warning}
+## Questions sur Dove (à préparer pour l'examen)
+1. Quel a été l'**évolution** des publicités de Dove (1957 → 1986 → 2007 → 2024) ?
+2. Comment le **message a-t-il changé** ? Pourquoi ?
+3. Quelles sont les **valeurs** communiquées par Real Beauty ?
+4. Quel est le **symbole** de Dove ? Est-il bien utilisé (alignement valeurs) ?
+5. Dove communique-t-elle aussi à travers des **comportements / actions** ?
+6. L'image de Dove est-elle **positive ou négative** ? (parodies, scrutiny)
+:::
+
+### Évolution Dove (timeline mémo)
+- **1957-1970** : savon pratique, fonctionnel (« 1/4 hydrating cream »)
+- **1986-2007** : positionnement « mild », féminin
+- **2006 → 2014** : **Real Beauty campaign** (vraie femmes, anti-stéréotypes)
+- **2014** : « Redefine beauty » (#selfie) — médias sociaux encore considérés positifs
+- **2016** : « My beauty my say » (femmes inspirantes, UGC)
+- **2024** : **Anti-AI stance** — Dove s'engage à ne pas utiliser d'IA pour ses images. Prolongation de Real Beauty à l'ère numérique.
+
+### Publicité « advocacy » : le risque
+La publicité avec **engagement social fort** est un **risque** : si Dove défend Real Beauty, l'entreprise est scrutée dans **toutes ses autres activités** (Axe, parent Unilever). Les **parodies** de Dove (2007-2008) ont exploité cet écart entre advocacy et pratiques réelles.
+
+::: {.callout-note}
+## Récapitulatif Ch.1 — Image d'entreprise
+- 6 définitions de l'image (associations, multidimensionnelle, impressions)
+- Modèle Birkigt-Stadler (1986) : 4 piliers (valeurs + comportements + communication + symboles) → image
+- Valeurs : centrales, distinctives, durables (3-5 max) — Dove = real beauty, diversité
+- Comportements : accord avec communication, sinon tromperie. Marques sans pub (Tesla, Red Bull, Zara)
+- Symboles : tangibles, alignés valeurs, cohérents-répétitifs. Dove = colombe (paix, douceur)
+- Cas Dove : 6 questions-type + évolution timeline + risque advocacy
+:::

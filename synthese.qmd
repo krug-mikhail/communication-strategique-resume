@@ -1,0 +1,146 @@
+---
+title: "Synthèse — tous les frameworks en un coup d'œil"
+---
+
+::: {.callout-tip}
+## Mode d'emploi
+Cette page = ta **mémoire active** la veille de l'examen. Tableaux denses, tout y est. Plus tu la relis, plus le bon framework te vient à l'esprit face à une question.
+:::
+
+## 1. Tous les frameworks du cours, par bloc
+
+### Bloc 0 — Introduction
+
+| Framework | Auteurs | Idée centrale |
+|---|---|---|
+| Définitions comm strat | Cutlip 2000 / Argenti 2005 / van Riel 2007 / Coombs 2007 / Ihlen 2009 | Fonction de gestion qui maintient les relations |
+| **4 modèles RP** | **Grunig & Hunt (1984)** | Press agentry / Public info / Two-way asym / Two-way sym |
+| **Théorie des systèmes** | **Luhmann** | Société = communications, codes binaires, autopoïèse, RP = traducteurs |
+| Distinction commercial / non-commercial | Hutton (1996) | 2 sphères → fondement des 3 blocs |
+
+### Bloc 1 — Communication commerciale
+
+| Framework | Auteurs | Idée centrale |
+|---|---|---|
+| **Image** | Lemmink, Bromley, Gray & Balmer, Cornelissen, Grunig | Multidimensionnelle, mentale, holistique |
+| **Identité 4 piliers** | **Birkigt & Stadler (1986)** | Valeurs + Comm + Comportements + Symboles → Image |
+| Définition pub | Rossiter & Percy (1997) | Persuasion **indirecte** |
+| Modèle outbound vs inbound | — | Push vs pull |
+| **5 catégories influenceurs** | **Campbell & Farrell (2020)** | Célébrités / Méga / Macro / Micro / Nano |
+| Informateurs / divertisseurs | McCracken 1989 ; Ren 2023 | Utilitaire vs hédonique |
+| Followers ≠ influence | Ren 2023 ; De Veirman 2017 | Authenticité > portée |
+| **4 risques éthiques digitaux** | Yildirim 2021 ; Strycharz & Duivenvoorde 2021 | Honnêteté / Autonomie / Justice / Non-malfaisance |
+| **Plan 4 étapes** | **Cutlip et al. (2006)** | Analyse → Création → Action → Évaluation |
+| **Buyer persona** | **Pruitt & Adlin (2006)** | Humaniser le segment (7 catégories) |
+| **Brief pub** | **Rossiter & Percy (1997)** | Pour [cible] / [marque] / pas-accent / mention / trade-off |
+| 3 décisions agence | Rossiter & Percy | Produit/usager · Convoyeur · Heuristique |
+| **ELM** | **Petty & Cacioppo (1986)** | Élab. forte = route centrale ; élab. faible = route périphérique |
+| 6 heuristiques pub | Rossiter & Percy | Témoignage, célébrité, statut, émotion, problème, humour |
+| **Kelly Repertory Grid** | **Kelly (1955)** ; Fransella & Bannister 1977 | Qualitatif projectif, triades, construct/contrast |
+| Échelles attitude | Likert / Osgood | Quanti, Likert 1-7, Osgood différentiel |
+
+### Bloc 2 — Communication non commerciale (parties prenantes)
+
+| Framework | Auteurs | Idée centrale |
+|---|---|---|
+| Définition stakeholder | Freeman (1984) | Affecte ou est affecté par l'organisation |
+| **Matrice pouvoir/intérêt** | **Mendelow (1991)** | 4 quadrants (key players, keep satisfied, keep informed, min effort) |
+| **Typologie stakeholders** | **Mitchell, Agle & Wood (1997)** | 7 types selon 3 attributs (pouvoir + légitimité + urgence) |
+| **Excellence theory** | **Grunig (1992 ; 2008)** | Two-way symmetric, relations long terme, public stratégique |
+| **Segmentation publics** | **Kim, Ni & Sha (2008)** | Non-public / latent / aware / active |
+| **Smith (modèle 4-étapes)** | **Smith (2017)** | Formative R → Strategy → Tactics → Evaluative R |
+| **5 objectifs comm** | **Hallahan (2014)** | Awareness / Information / Persuasion / Engagement / Advocacy |
+| **4 stratégies message** | **Werder (2014)** | Informative / Argumentation / Persuasion / Dialogique |
+| **Pyramide évaluation** | **Lindenmann (2006)** | OUTPUT → OUT-TAKE → OUTCOME → INSTITUTIONNEL |
+
+### Bloc 3 — Parties prenantes clés (employés + médias)
+
+| Framework | Auteurs | Idée centrale |
+|---|---|---|
+| **7 perspectives organisationnelles** | **Krone, Jablin & Putnam (1987)** | Mécaniste / Psychologique / Interprétative / Systémique / Culturelle / Critique / Féministe |
+| **Competing Values Framework** | **Cameron & Quinn (2011)** | 4 cultures : Clan / Adhocracy / Market / Hierarchy |
+| Identification organisationnelle | Ashforth & Mael (1989) ; Smidts et al. (2001) | « Je SUIS » l'entreprise ; dépend comm interne + prestige + distinctivité |
+| **Agenda-setting** | **McCombs (2008)** | 3 niveaux : objets / attributs (framing) / réseaux (NAS) |
+| Gatekeeping | White 1950 ; Shoemaker | Filtrage de l'info par journalistes |
+| **Nonmarket strategy** | **Baron (2013)** | 4I : Issues / Interests / Institutions / Information |
+
+## 2. Cas d'étude clés — récap croisée
+
+| Cas | Bloc | Théorie principale mobilisée | Ce qu'il faut savoir | Question type examen |
+|---|---|---|---|---|
+| **Dove** (Real Beauty, Anti-IA) | 1 | **Birkigt-Stadler** (4 piliers) ; advocacy ; CGU ; ELM ; brief Rossiter & Percy | Évolution depuis 2006 ; Real Beauty + anti-stéréotypes ; 2024 Anti-IA ; risque advocacy (Axe-Unilever) ; symbole colombe | « Quels piliers de Birkigt-Stadler sont mobilisés dans Real Beauty ? Construisez le brief Rossiter & Percy. » |
+| **EcoAlf** (« no Planet B ») | 2 | **Mitchell-Agle-Wood** ; **Grunig excellence** ; **Hallahan** + **Werder** | Marque éco ; multi-stakeholders (pêcheurs, ONG, régulateurs) ; comportement-first ; advocacy assumée | « Identifiez les parties prenantes critiques d'EcoAlf et bâtissez un plan de communication (objectifs Hallahan + stratégies Werder). » |
+| **Amazon** (workplace culture) | 3 | **Cameron & Quinn** (Market) ; **Krone-Jablin-Putnam** ; identification Smidts | Culture Market pure ; tensions performance/well-being ; Leadership Principles ; warehouse workers vs top management ; syndicalisation | « Analysez la culture d'Amazon via le CVF. Quels leviers de comm interne pour passer vers Market+Clan ? » |
+| **Barilla** (crise LGBT 2013) | 3 | **Agenda-setting** (3 niveaux) ; **Baron** nonmarket ; Birkigt-Stadler ; Mitchell-Agle-Wood | Déclaration Guido Barilla 2013 → #BoycottBarilla → reconstruction sur 6 ans via comportements (Diversity Board) | « Analysez la crise Barilla via agenda-setting à 3 niveaux. Quelle stratégie de sortie de crise ? » |
+
+## 3. Workflow examen — « face à une question type X, quel framework ? »
+
+| Question | Framework à mobiliser |
+|---|---|
+| « De quoi est faite l'image de cette entreprise ? » | **Birkigt-Stadler** (4 piliers) |
+| « Cette pub est-elle outbound ou inbound ? » | **Rossiter & Percy** modèle pub |
+| « Qui sont les influenceurs à recruter ? » | **Campbell & Farrell** typologie + Ren 2023 |
+| « Cette pub est-elle éthique ? » | **Yildirim** 4 risques |
+| « Comment briefer une agence ? » | **Buyer persona** + **Brief Rossiter & Percy** |
+| « Comment cette pub fonctionne mentalement ? » | **ELM** (Petty & Cacioppo) + heuristiques |
+| « Comment mesurer l'image ? » | **Kelly grid** (quali) ou **Likert/Osgood** (quanti) |
+| « Quelles parties prenantes prioriser ? » | **Mitchell-Agle-Wood** (7 types) + **Mendelow** |
+| « Quel objectif viser ? » | **Hallahan** (5 niveaux) + SMART |
+| « Quelle stratégie de message ? » | **Werder** (4 stratégies) |
+| « Comment mesurer le succès ? » | **Lindenmann** (4 niveaux KPIs) |
+| « Quelle culture cette entreprise a-t-elle ? » | **Cameron & Quinn** CVF |
+| « Comment voir cette comm interne ? » | **Krone-Jablin-Putnam** (7 perspectives) |
+| « Mes employés s'identifient-ils ? » | **Smidts et al.** + Ashforth & Mael |
+| « Comment fonctionne ce traitement médiatique ? » | **McCombs** agenda-setting 3 niveaux |
+| « Quelle stratégie hors-marché ? » | **Baron** (4I) |
+| « Quelle relation à long terme ? » | **Grunig excellence** (two-way symmetric) |
+
+## 4. Reliances inter-blocs (à mobiliser dans la question d'élaboration)
+
+```
+BLOC 1                        BLOC 2                         BLOC 3
+Image (Birkigt-Stadler)  ←→   Stakeholders (M-A-W)     ←→   Employés + médias
+Publicité (R&P)               Plan (Smith)                  Culture (C&Q)
+Brief / persona               Objectifs (Hallahan)          Agenda (McCombs)
+Kelly grid                    Message (Werder)              Identification (Smidts)
+                              KPIs (Lindenmann)             Nonmarket (Baron)
+                                     │
+                              GRUNIG EXCELLENCE THEORY
+                              (twoway symmetric = horizon)
+```
+
+::: {.callout-important}
+## Le **liant** du cours = la théorie de Grunig
+Quasi toutes les questions de réflexion ou d'élaboration gagnent à invoquer le **modèle de Grunig & Hunt + excellence theory** :
+- Quel **modèle** est utilisé ?
+- Aurait-il fallu un modèle **plus symétrique** ?
+- Quel **gain** y aurait-il à passer en two-way symmetric ?
+:::
+
+## 5. Tableau de mobilisation rapide (le « cheat sheet » mental)
+
+| Concept | Mémo |
+|---|---|
+| 4 modèles Grunig | Press agentry · Public info · 2-way asym · 2-way sym |
+| 4 piliers Birkigt-Stadler | Valeurs · Comm · Comportements · Symboles |
+| 4 risques digitaux | Honnêteté · Autonomie · Justice · Non-malfaisance |
+| 5 influenceurs | Célébrités · Méga · Macro · Micro · Nano |
+| 5 critères convoyeur | Attention · Reconnaissable · Curieux · Message-associé · Pas-conflit |
+| 6 heuristiques pub | Témoignage · Célébrité · Statut · Émotion · Problème · Humour |
+| 7 types stakeholders (M-A-W) | Dormant · Discretionary · Demanding · Dangerous · Dominant · Dependent · Definitive |
+| 4 publics K-N-S | Non-public · Latent · Aware · Active |
+| 5 objectifs Hallahan | Awareness · Information · Persuasion · Engagement · Advocacy |
+| 4 stratégies Werder | Informative · Argumentation · Persuasion · Dialogique |
+| 4 KPIs Lindenmann | OUTPUT · OUT-TAKE · OUTCOME · INSTITUTIONNEL |
+| 7 perspectives K-J-P | Mécaniste · Psycho · Interprétative · Systémique · Culturelle · Critique · Féministe |
+| 4 cultures C&Q | Clan · Adhocracy · Market · Hierarchy |
+| 3 niveaux agenda-setting | Sujets · Attributs (framing) · Réseaux NAS |
+| 4I Baron | Issues · Interests · Institutions · Information |
+
+::: {.callout-note}
+## Récapitulatif Synthèse
+- Mémoriser les **listes numérotées** (4 piliers, 5 niveaux, 7 types) = la base des QCM contenu
+- Mémoriser les **4 cas d'étude** et les théories qu'ils illustrent = la base des QCM réflexion + question d'élaboration
+- Toujours pouvoir **citer 1 framework par bloc** dans une question ouverte = signal de maîtrise
+- Le fil rouge = **Grunig excellence** : peux toujours l'invoquer
+:::

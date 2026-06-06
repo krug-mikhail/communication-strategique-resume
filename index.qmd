@@ -1,0 +1,100 @@
+---
+title: "Communication Stratégique — Résumé"
+toc: false
+---
+
+::: {.callout-tip}
+## 🎯 Cours BA Communication Stratégique — UE-EKM.00510
+**Prof. Dr. Laura Illia** · UNIFR SP 2026 · Département des sciences de la communication et des médias.
+
+**Examen final écrit : 8 juin 2026, 17h00** — 100 % de la note + bonus facultatif (max 0.5 pts).
+:::
+
+## Format de l'examen — confirmé par la prof (slide 22)
+
+::: {.callout-important}
+| Type | Nb | Points/Q | Total |
+|---|---|---|---|
+| **QCM Contenu** (définitions, concepts, théories) | **15** | 1 | 15 |
+| **QCM Réflexion** (application des cadres à un cas) | **9** | 4 | 36 |
+| **Question d'élaboration** (création à partir des cadres) | **1** | 9 | 9 |
+| **TOTAL** | **25** | | **60** |
+
+Par bloc : **5 QCM contenu + 3 QCM réflexion**. **1 question ouverte sur l'ensemble du cours**.
+
+**Note (max 6)** = ((SCORE × 5 / 60) + 1). **Pour réussir : ≥ 36 / 60**.
+:::
+
+→ Voir la page complète d'**[analyse du format examen](format_examen.html)** avec mon analyse des sujets les plus probables.
+
+## Structure du cours — 3 blocs d'apprentissage
+
+```{=html}
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:18px 0">
+  <a href="01_Introduction.html" style="background:#1e40af;color:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block">
+    <div style="font-size:.85rem;opacity:.85">Préambule</div>
+    <h3 style="margin:6px 0;color:#fff">Introduction</h3>
+    <p style="margin:0;font-size:.9rem;opacity:.92">4 modèles de Grunig & Hunt · Théorie des systèmes (Luhmann) · Rôle des RP</p>
+  </a>
+  <a href="02_B1_Image_entreprise.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #16a34a;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#16a34a;font-weight:700">BLOC 1 · Comm commerciale</div>
+    <h3 style="margin:6px 0;color:#1f2937">Image d'entreprise</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Modèle Birkigt-Stadler (valeurs, comm, comportements, symboles) · Cas Dove</p>
+  </a>
+  <a href="03_B1_Publicite.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #16a34a;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#16a34a;font-weight:700">BLOC 1 · Comm commerciale</div>
+    <h3 style="margin:6px 0;color:#1f2937">Publicité</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Modèle traditionnel vs digital · CGU · Influenceurs · Risques éthiques</p>
+  </a>
+  <a href="04_B1_Outils.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #16a34a;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#16a34a;font-weight:700">BLOC 1 · Outils</div>
+    <h3 style="margin:6px 0;color:#1f2937">Brief campagne + Kelly grid</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Buyer persona · Brief Rossiter-Percy · Convoyeur · Heuristiques</p>
+  </a>
+  <a href="05_B2_Parties_prenantes.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #ea580c;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#ea580c;font-weight:700">BLOC 2 · Non commerciale</div>
+    <h3 style="margin:6px 0;color:#1f2937">Analyse parties prenantes</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Modèles d'analyse · Stratégie de message · Cas EcoAlf</p>
+  </a>
+  <a href="06_B2_Plan_communication.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #ea580c;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#ea580c;font-weight:700">BLOC 2 · Outils</div>
+    <h3 style="margin:6px 0;color:#1f2937">Plan de communication</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Objectifs (Hallahan) · Stratégies (Werder) · Évaluation (Lindenmann) · KPIs</p>
+  </a>
+  <a href="07_B3_Employes.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #7c3aed;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#7c3aed;font-weight:700">BLOC 3 · Parties prenantes clés</div>
+    <h3 style="margin:6px 0;color:#1f2937">Communication interne</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Perspectives Krone/Jablin/Putnam · Cameron & Quinn (CVF) · Cas Amazon</p>
+  </a>
+  <a href="08_B3_Medias.html" style="background:#fff;padding:18px;border-radius:12px;text-decoration:none;display:block;border-left:6px solid #7c3aed;box-shadow:0 2px 8px rgba(0,0,0,.06)">
+    <div style="font-size:.85rem;color:#7c3aed;font-weight:700">BLOC 3 · Parties prenantes clés</div>
+    <h3 style="margin:6px 0;color:#1f2937">Relation médias</h3>
+    <p style="margin:0;font-size:.9rem;color:#4b5563">Agenda-setting (McCombs) · Cas Barilla</p>
+  </a>
+</div>
+```
+
+## Outils de révision
+
+- **[📋 Format examen (preshot)](format_examen.html)** — analyse complète du format et des sujets les plus probables
+- **[Synthèse](synthese.html)** — tous les frameworks + cas d'étude en un coup d'œil
+- **[Glossaire](glossaire.html)** — chaque terme défini en langage simple
+- **[Examen blanc 1 (Réaliste)](examen_blanc_1.html)** — format EXACT prof (25 q, 60 pts)
+- **[Examen blanc 2 (Difficile)](examen_blanc_2.html)** — stress-test niveau examen+
+
+## Cas d'étude clés
+
+| Bloc | Cas | Thème |
+|---|---|---|
+| 1 | **Dove** (Anti-AI, Real Beauty) | Image d'entreprise + publicité avec advocacy |
+| 2 | **EcoAlf** | Parties prenantes + plan de communication non commerciale |
+| 3 | **Amazon** | Communication interne et culture organisationnelle |
+| 3 | **Barilla** | Relation médias et agenda-setting |
+
+## Le fil conducteur
+
+> La communication stratégique = **gérer les relations entre l'organisation et ses parties prenantes** pour combler l'écart entre la **réalité** (ce que l'entreprise fait) et la **perception** des publics. Elle utilise **4 modèles** (Grunig & Hunt) selon le degré d'interaction et de symétrie souhaité.
+
+**Bloc 1** : comment construire **l'image** et la **publicité** pour les consommateurs (commercial).
+**Bloc 2** : comment gérer la **relation avec les parties prenantes** par un plan structuré (objectifs, messages, évaluation).
+**Bloc 3** : focus sur les **2 publics clés** = employés (interne) + médias (intermédiaires).

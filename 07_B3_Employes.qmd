@@ -1,0 +1,210 @@
+---
+title: "6 · Communication interne (employés)"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+La communication interne ne se réduit pas à diffuser de l'info : elle **construit la culture**. **7 perspectives** théoriques (Krone, Jablin & Putnam, 1987) éclairent la communication organisationnelle. Le **Competing Values Framework** (Cameron & Quinn, 2011) propose **4 cultures**. L'**identification organisationnelle** (Ashforth & Mael ; Smidts) est l'indicateur-clé de l'engagement.
+:::
+
+## Pourquoi les employés sont une partie prenante critique
+
+| Rôle | Conséquence |
+|---|---|
+| **Public interne** | Ils reçoivent la communication corporate avant les externes |
+| **Ambassadeurs** | Ils communiquent l'entreprise au-dehors (employee branding) |
+| **Co-créateurs** | Leur comportement **EST** l'image (cf. Birkigt-Stadler, pilier comportement) |
+| **Public actif** | Quand ils ne sont pas satisfaits → fuite, plainte publique, sabotage |
+
+::: {.callout-important}
+## La règle d'or de la communication interne
+**Les employés doivent recevoir l'information AVANT les médias externes.** Sinon : sentiment de trahison, perte de confiance, désengagement.
+:::
+
+## Les 7 perspectives de Krone, Jablin & Putnam (1987)
+
+::: {.callout-important}
+## 7 perspectives sur la communication organisationnelle
+Krone, Jablin & Putnam (1987) identifient **7 façons** de regarder la communication dans les organisations :
+:::
+
+| # | Perspective | Voit la communication comme… | Implication pratique |
+|---|---|---|---|
+| **1** | **Mécaniste** | Un **transfert d'information** d'un émetteur à un récepteur, comme un signal dans un canal | Optimiser canaux, réduire bruit, mesurer reach |
+| **2** | **Psychologique** | Un processus **mental** d'encodage/décodage influencé par perceptions et attitudes individuelles | Segmenter selon profils, adapter le message |
+| **3** | **Interprétative-symbolique** | Une **construction de sens partagée** (sense-making) via symboles, récits, rituels | Storytelling, culture, métaphores |
+| **4** | **Systémique-interactionnelle** | Un **système d'interactions** où chaque message affecte tout le réseau | Analyser dynamiques de groupe, feedback loops |
+| **5** | **Culturelle** | L'**expression et la création de la culture** organisationnelle | Travailler les rituels, valeurs partagées, mythes |
+| **6** | **Critique** | Un **outil de pouvoir** et de domination, instrument idéologique | Démasquer les rapports de force, donner voix aux subalternes |
+| **7** | **Féministe** | Une perspective qui **interroge les biais de genre** dans les discours et structures | Inclure, équilibrer, lutter contre invisibilisation |
+
+::: {.callout-tip collapse="true"}
+## En simple
+Tu peux regarder une réunion d'entreprise de 7 façons :
+- **Mécaniste** : « Combien d'infos transmises ? »
+- **Psychologique** : « Chacun a-t-il compris selon son profil ? »
+- **Interprétative** : « Quel sens partagé en ressort ? »
+- **Systémique** : « Comment ça résonne dans tout le réseau ? »
+- **Culturelle** : « Quelle culture cela crée/renforce ? »
+- **Critique** : « Qui parle ? Qui est silencié ? »
+- **Féministe** : « Les femmes ont-elles eu le même espace ? »
+Chaque perspective révèle quelque chose que les autres ratent.
+:::
+
+::: {.callout-warning}
+## À l'examen
+Les 7 perspectives ne sont **pas exclusives** — une bonne analyse en mobilise plusieurs. Mais elles dénotent des **paradigmes** différents :
+- Perspectives **1-2** = paradigme **positiviste** (mesure objective).
+- Perspectives **3-5** = paradigme **interprétatif** (sens).
+- Perspectives **6-7** = paradigme **critique** (pouvoir).
+:::
+
+## Competing Values Framework — Cameron & Quinn (2011)
+
+::: {.callout-important}
+## Le CVF en bref
+Cameron & Quinn (2011) cartographient la culture organisationnelle sur **2 axes** :
+
+- **Axe horizontal** : focus **interne** (intégration, unité) ↔ focus **externe** (différenciation, marché)
+- **Axe vertical** : **flexibilité** (changement, adaptation) ↔ **contrôle** (stabilité, ordre)
+
+→ 4 cultures émergent dans les 4 quadrants.
+:::
+
+```
+              FLEXIBILITÉ
+                  │
+       CLAN       │      ADHOCRACY
+    (collaborer)  │     (créer)
+                  │
+   ───────────────┼─────────────── EXTERNE
+       INTERNE    │
+                  │
+    HIERARCHY     │       MARKET
+    (contrôler)   │     (concurrencer)
+                  │
+              CONTRÔLE
+```
+
+### Les 4 cultures (à mémoriser)
+
+| Culture | Quadrant | Leader-type | Valeurs centrales | Critère de succès |
+|---|---|---|---|---|
+| **CLAN** | Interne + flexibilité | **Mentor**, facilitateur, parent | Collaboration, loyauté, développement humain | Cohésion, satisfaction employés |
+| **ADHOCRACY** | Externe + flexibilité | **Innovateur**, visionnaire, entrepreneur | Créativité, prise de risque, adaptation | Innovation, nouveaux produits |
+| **MARKET** | Externe + contrôle | **Compétiteur**, hard driver | Résultats, parts de marché, agressivité | Performance, profit, victoire |
+| **HIERARCHY** | Interne + contrôle | **Coordinateur**, organisateur | Procédures, stabilité, prévisibilité | Efficience, ponctualité, normes |
+
+::: {.callout-tip collapse="true"}
+## Exemples
+- **Clan** : Patagonia, IDEO. Famille, équipe soudée, formation.
+- **Adhocracy** : Google X, startups. « Move fast and break things. »
+- **Market** : Amazon, GE Welch-era. Performance brute, classement.
+- **Hierarchy** : administration, McDonalds, banques traditionnelles. Procédures.
+:::
+
+### Outil de diagnostic : OCAI
+
+Cameron & Quinn proposent l'**OCAI** (Organizational Culture Assessment Instrument) — questionnaire qui permet à chaque employé de positionner sa culture **actuelle** et **désirée** sur les 4 quadrants. Révèle les **écarts** à combler.
+
+## Identification organisationnelle
+
+::: {.callout-important}
+## Définition (Ashforth & Mael, 1989)
+**Identification organisationnelle** = sentiment psychologique d'**appartenance** à l'organisation, où l'identité personnelle de l'employé **se confond partiellement** avec l'identité de l'entreprise.
+
+« **Je suis Apple** » (et pas seulement « Je travaille **chez** Apple »).
+:::
+
+### Mécanismes (Smidts et al., 2001)
+
+Smidts, Pruyn & van Riel (2001) montrent que l'identification dépend de :
+
+| Facteur | Effet |
+|---|---|
+| **Communication interne perçue** | Plus elle est ouverte/transparente, plus l'identification est forte |
+| **Prestige perçu externe** | Si « les autres admirent mon entreprise », je m'identifie davantage |
+| **Caractère distinctif** | Une identité claire et unique facilite l'identification |
+| **Centralité, durabilité** | Cf. Albert & Whetten (1985) : valeurs perçues comme centrales et durables |
+
+### Conséquences positives
+
+- Engagement, loyauté, **réduction du turnover**
+- Comportements **pro-organisationnels** (OCB)
+- Ambassadorship spontané
+- Résilience en cas de crise
+
+### Risques
+
+- **Sur-identification** → conformisme, perte d'esprit critique
+- **Désidentification** brutale en cas de scandale (Volkswagen dieselgate)
+
+## Cas Amazon — tensions culture rapide vs employee well-being
+
+::: {.callout-important}
+## Le cas en bref
+**Amazon** est un emblème de la culture **MARKET** (Cameron & Quinn) : focus externe, contrôle, performance brute. Leadership Principles très exigeants (« Customer obsession », « Bias for action », « Deliver results »).
+
+Tensions médiatisées :
+- Conditions de travail dans les **fulfillment centers**
+- **Surveillance** intense des performances
+- Turn-over élevé chez les warehouse workers
+- Tentatives syndicales (NY, AL)
+:::
+
+### Analyse via les 7 perspectives Krone-Jablin-Putnam
+
+| Perspective | Lecture Amazon |
+|---|---|
+| **Mécaniste** | Communication interne hyper-efficace (tableaux de bord, dashboards) |
+| **Psychologique** | Stress individuel, pression sur la performance |
+| **Culturelle** | Culture **MARKET** + Leadership Principles comme rituel d'embauche/évaluation |
+| **Critique** | Asymétrie de pouvoir entre top management et warehouse workers |
+| **Féministe** | Représentation féminine en hausse au top, mais inégalités structurelles persistantes |
+
+### Question type examen Amazon
+
+::: {.callout-warning}
+## Question d'élaboration possible
+« Si Amazon voulait passer d'une culture MARKET à une culture plus équilibrée MARKET+CLAN, quels seraient les 3 leviers de communication interne à activer ? »
+
+Réponse cadre :
+1. **Communication symétrique** (Grunig) : dialogue avec représentants des employés, vraie écoute des Town Halls.
+2. **Storytelling** sur les **valeurs humaines** (perspective culturelle de Krone et al.).
+3. **Mesure de l'identification organisationnelle** (Smidts) avec dashboards lisibles, pas seulement performance.
+:::
+
+## Outils concrets de communication interne
+
+| Outil | Type | Fonction |
+|---|---|---|
+| **Intranet / portail employé** | Asynchrone, écrit | Information, ressources, news |
+| **Newsletter interne** | Asynchrone | Sensemaking, storytelling régulier |
+| **Town hall meeting** | Synchrone | Dialogue CEO-employés (two-way symmetric) |
+| **Employee app** (Workplace, Slack) | Synchrone-asynchrone | Connexion horizontale, conversation continue |
+| **Survey engagement** (eNPS, pulse) | Mesure | Feedback continu, OCAI |
+| **Storytelling vidéo** (« day in the life ») | Asynchrone | Identification, fierté, recrutement |
+
+::: {.callout-tip collapse="true"}
+## Lien avec le modèle de Grunig
+Une **vraie** communication interne excellente = **two-way symmetric** : Town halls réels (pas mises en scène), Q&A non filtrés, mesure d'engagement honnête, prise en compte des feedbacks.
+:::
+
+## Synthèse pour l'examen
+
+| Concept | Auteur | À mémoriser |
+|---|---|---|
+| 7 perspectives | Krone, Jablin, Putnam (1987) | Mécaniste, psycho, interprétative, systémique, culturelle, critique, féministe |
+| 4 cultures | Cameron & Quinn (2011) | Clan, Adhocracy, Market, Hierarchy (2 axes : interne/externe × flex/contrôle) |
+| OCAI | Cameron & Quinn | Outil de diagnostic culture actuelle vs désirée |
+| Identification organisationnelle | Ashforth & Mael (1989) ; Smidts et al. (2001) | « Je suis » (≠ « je travaille chez ») |
+
+::: {.callout-note}
+## Récapitulatif Ch.6 — Employés
+- Les employés = **partie prenante critique** (interne, ambassadrice, co-créatrice)
+- **7 perspectives** Krone-Jablin-Putnam (1987) : 3 paradigmes (positiviste/interprétatif/critique)
+- **Competing Values Framework** Cameron & Quinn (2011) : 4 cultures (Clan, Adhocracy, Market, Hierarchy)
+- **Identification organisationnelle** Smidts et al. (2001) : dépend de comm interne, prestige perçu, distinctivité
+- **Cas Amazon** : culture MARKET pure → tensions avec well-being, syndicalisation
+- **Outils** : intranet, town hall, app, survey, storytelling
+:::

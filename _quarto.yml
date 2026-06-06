@@ -1,0 +1,86 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "examen_blanc_1.html"
+    - "examen_blanc_2.html"
+
+website:
+  title: "Communication Stratégique — Résumé"
+  description: "Résumé pédagogique Communication Stratégique — Prof. Illia, SP 2026"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Accueil
+      - text: "Bloc 1 · Comm commerciale"
+        menu:
+          - href: 01_Introduction.qmd
+            text: "0 · Introduction & 4 modèles RP"
+          - href: 02_B1_Image_entreprise.qmd
+            text: "1 · Image d'entreprise (Birkigt-Stadler)"
+          - href: 03_B1_Publicite.qmd
+            text: "2 · Publicité (trad + digitale + influenceurs)"
+          - href: 04_B1_Outils.qmd
+            text: "3 · Outils : brief + Kelly grid"
+      - text: "Bloc 2 · Parties prenantes"
+        menu:
+          - href: 05_B2_Parties_prenantes.qmd
+            text: "4 · Analyse parties prenantes"
+          - href: 06_B2_Plan_communication.qmd
+            text: "5 · Plan de communication (objectifs, KPIs)"
+      - text: "Bloc 3 · Employés & médias"
+        menu:
+          - href: 07_B3_Employes.qmd
+            text: "6 · Communication interne (employés)"
+          - href: 08_B3_Medias.qmd
+            text: "7 · Relation médias (agenda-setting)"
+      - href: synthese.qmd
+        text: "Synthèse"
+      - href: glossaire.qmd
+        text: Glossaire
+      - href: format_examen.qmd
+        text: "📋 Format examen (preshot)"
+      - text: "Examens blancs"
+        menu:
+          - href: examen_blanc_1.html
+            text: "Examen 1 · Réaliste (format exact)"
+          - href: examen_blanc_2.html
+            text: "Examen 2 · Difficile (stress-test)"
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - index.qmd
+      - section: "Bloc 1 · Communication commerciale"
+        contents:
+          - 01_Introduction.qmd
+          - 02_B1_Image_entreprise.qmd
+          - 03_B1_Publicite.qmd
+          - 04_B1_Outils.qmd
+      - section: "Bloc 2 · Parties prenantes"
+        contents:
+          - 05_B2_Parties_prenantes.qmd
+          - 06_B2_Plan_communication.qmd
+      - section: "Bloc 3 · Employés & médias"
+        contents:
+          - 07_B3_Employes.qmd
+          - 08_B3_Medias.qmd
+      - section: "Outils de révision"
+        contents:
+          - synthese.qmd
+          - glossaire.qmd
+          - format_examen.qmd
+
+execute:
+  enabled: false
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-copy: true
+    code-overflow: wrap
+    smooth-scroll: true
+    link-external-newwindow: true

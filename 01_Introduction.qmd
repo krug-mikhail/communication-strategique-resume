@@ -1,0 +1,146 @@
+---
+title: "0 · Introduction et 4 modèles de RP"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+La **communication stratégique = RP** : fonction de gestion qui maintient les **relations** entre organisation et publics. **4 modèles** (Grunig & Hunt, 1984) selon que la communication est uni/bidirectionnelle et persuasion-orientée ou compréhension-mutuelle.
+:::
+
+## Définitions de la communication stratégique
+
+| Auteur·e·s | Définition |
+|---|---|
+| **Cutlip, Center & Broom (2000)** | « Fonction de gestion ayant pour objectif de maintenir des **relations inter-organisationnelles d'intérêt mutuel** entre l'organisation et ses publics, relations qui déterminent le succès ou la faillite de l'organisation. » |
+| **Argenti, Howell & Beck (2005)** | Communication **alignée sur la stratégie globale** de l'entreprise afin d'améliorer son **positionnement stratégique**. |
+| **van Riel & Fombrun (2007)** | Gérer et orchestrer toute la communication interne et externe pour créer des **points de départ favorables** avec les parties prenantes dont l'entreprise dépend. Objectif : **« license to operate »**. |
+| **Coombs & Holladay (2007)** | Communication comme moyen d'**influencer les perceptions** des parties prenantes. |
+| **Ihlen & van Ruler (2009)** | Communication **constitutive** de la participation des organisations aux **processus délibératifs de la sphère publique**. |
+
+::: {.callout-important}
+## Deux rôles à distinguer (à mémoriser pour l'examen)
+🔵 **Rôle « influencer les perceptions »** = communication commerciale (vendre, persuader)
+🟢 **Rôle « faire participer l'organisation dans la sphère publique »** = communication non commerciale (dialoguer, négocier, légitimer)
+:::
+
+## Visualisation : Argenti, Howell & Beck (2005)
+
+```
+ORGANISATION                                            PARTIE PRENANTE
+(stratégie)        ────messages via canaux─→            (perceptions, évaluations)
+                   ←──analyse perceptions+feedback──
+```
+
+L'organisation **envoie** des messages basés sur sa stratégie (produits, opérations, innovation, finances). La partie prenante **renvoie** des perceptions/évaluations qui doivent être analysées pour ajuster.
+
+## Les 4 modèles de Grunig & Hunt (1984) — LA théorie de référence
+
+| Modèle | Direction | Persuasion ? | Recherche ? | Exemple |
+|---|---|---|---|---|
+| **1. Press agentry** (agence de presse) | Unidirectionnel (source → récepteur) | **OUI** (demi-vérités, persuasion) | Non | Sport, théâtres, publicité spectacle |
+| **2. Public information** | Unidirectionnel (source → récepteur) | NON (info **vraie**) | Pas forcément | Communiqués gouvernement, ONG, université (Unicom) |
+| **3. Two-way asymmetric** (bidirectionnel asymétrique) | Bidirectionnel (source ↔ récepteur) | **OUI** (persuasion scientifique) | Oui (formelle, intègre attitudes du public) | Entreprises en marché concurrentiel (Helsana+, Nespresso recycling) |
+| **4. Two-way symmetric** (bidirectionnel symétrique) | Bidirectionnel (groupe ↔ groupe) | NON (négociation, compréhension mutuelle) | Oui (formelle) | Marchés réglementés (Migros, Zurich Insurance, dialogues stakeholders) |
+
+::: {.callout-warning}
+## Attention à l'examen
+Les 4 modèles peuvent être **présents simultanément** dans une même organisation. Une grande entreprise peut faire du **press agentry** (publicité de masse) ET du **two-way symmetric** (dialogue avec ONG).
+
+**Question type contenu** : « Le modèle X utilise-t-il la persuasion ? Est-il bidirectionnel ? »
+**Question type réflexion** : « Le cas Dove (Real Beauty) illustre lequel des 4 modèles ? »
+:::
+
+### Critères distinctifs des 4 modèles
+
+| Critère | Press agentry | Public info | Two-way asymmetric | Two-way symmetric |
+|---|---|---|---|---|
+| Direction | 1 sens | 1 sens | 2 sens | 2 sens |
+| Persuasion | ✓ (demi-vérités) | ✗ | ✓ (scientifique) | ✗ (négociation) |
+| Recherche formelle | ✗ | ✗ | ✓ | ✓ |
+| Objectif | Convaincre à tout prix | Diffuser info vraie | Convaincre avec data | Compréhension mutuelle |
+
+## Théorie des systèmes (Luhmann) — la « grande théorie »
+
+Selon **Niklas Luhmann**, la société n'est pas faite d'individus mais de **communications**. Chaque système social a un **code** binaire qui définit sa fonction :
+
+| Système | Code |
+|---|---|
+| Médias | information / non-information |
+| Politique | gouvernement / opposition |
+| Économie | paiement / non-paiement |
+| Système légal | légal / illégal |
+| Sport | succès / pas de succès |
+| Science | vrai / faux |
+| Éducation | former / pas former |
+| Réseaux sociaux | viral / non viral |
+| Art | innovatif (beau) / imitatif (pas beau) |
+
+### Autopoïèse
+
+> **Capacité d'un système à se produire et reproduire lui-même grâce à ses propres opérations.**
+
+Un système autopoïétique **vit à travers ses propres communications** et n'agit pas en simple réaction à l'extérieur.
+
+::: {.callout-tip collapse="true"}
+## Exemple : un groupe WhatsApp très actif
+Chaque message incite les autres à répondre → la conversation **naît de la conversation elle-même**. C'est l'autopoïèse.
+:::
+
+### Rôle des RP dans la théorie de Luhmann (à mémoriser)
+
+::: {.callout-important}
+Les RP = **traducteurs** entre les **mondes autonomes** de l'organisation et des publics externes.
+
+1. **Gérer les relations et attentes** de manière ciblée pour faire face aux changements environnementaux, **éviter la dégénérescence du système** (entropie → destruction).
+2. **Traduire les codes** entre différents systèmes sociaux (économique → médiatique → juridique).
+3. **Adapter les messages** pour chaque système (ce qui compte pour l'entreprise n'est pas ce qui compte pour les médias).
+:::
+
+::: {.callout-tip collapse="true"}
+## Exemple : entreprise accusée de corruption
+- **Système économique** (entreprise) — code : paiement/non-paiement → rassurer clients/investisseurs sur stabilité.
+- **Système juridique** (tribunaux) — code : légal/illégal → corruption prouvée ou non ?
+- **Système médiatique** (journalistes) — code : information/non-info → révéler le scandaleux.
+
+**Rôle des RP** : (1) adapter pour l'économie « activité continue, nous coopérons », (2) communiqués pour médias « nous assumons », (3) dossiers pour justice « société collabore à l'enquête ».
+:::
+
+## Communication commerciale vs non commerciale (selon Hutton, 1996)
+
+::: {.callout-note}
+## Distinction-clé du cours
+**Communication commerciale** (Bloc 1) :
+- Publicité produit, marketing direct, salons, distribution, pricing, R&D produit.
+
+**Communication non commerciale** (Bloc 2 & 3) :
+- Publicité d'entreprise (corporate branding), investor relations, employee communication, gov affairs, media relations, crise, image de marque, dons charity.
+
+→ La frontière n'est pas étanche : publicité produit et publicité institutionnelle peuvent **se chevaucher** (campagne Dove Real Beauty est à la fois produit ET corporate).
+:::
+
+## RP en école de journalisme vs école de gestion
+
+| École de journalisme | École de gestion |
+|---|---|
+| Nature & histoire des RP | Environnement changeant pour business |
+| Recherche & opinion publique | Communiquer stratégiquement |
+| Strategic planning | Vue d'ensemble de la fonction Corporate Communication |
+| Action & communication | De « PR » à « CorpComm » |
+| Evaluation effectiveness | First spin doctors |
+| Media relations, employee comm, community relations | Managing image, identity, reputation, advertising, media, investor, employee, government, crisis |
+| Consumer relations, financial relations | |
+
+::: {.callout-warning}
+## Ce cours = école de gestion (Illia, Fribourg)
+La prof Illia approche les RP par la **gestion**, pas le journalisme. RP et communication stratégique sont **interchangeables** dans ce cours.
+:::
+
+::: {.callout-note}
+## Récapitulatif Ch.0
+- 5 définitions, deux rôles : **influencer perceptions** vs **participer sphère publique**
+- 4 modèles Grunig & Hunt : Press agentry / Public info / 2-way asymmetric / 2-way symmetric
+- Critères : direction (1/2 sens) + persuasion (oui/non) + recherche formelle (oui/non)
+- Théorie de Luhmann : société = communications, codes binaires, autopoïèse
+- Rôle RP = traducteurs entre systèmes, évitent l'entropie
+- Distinction commerciale / non-commerciale selon Hutton (1996)
+:::

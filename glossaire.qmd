@@ -1,0 +1,310 @@
+---
+title: "Glossaire"
+---
+
+::: {.callout-tip}
+## Mode d'emploi
+~80 termes, classés par ordre alphabétique. Chaque entrée : **définition simple** + **exemple cours**. Utilise Ctrl+F pour rechercher.
+:::
+
+## A
+
+**Advocacy (publicité)** — Publicité où l'entreprise prend **publiquement position** sur un enjeu social/environnemental. *Exemple* : Dove Real Beauty (anti-stéréotypes), Patagonia (climat). Risque : être scrutée dans toutes ses autres activités.
+
+**Agenda-setting (McCombs)** — Théorie : les médias ne disent pas **quoi** penser, mais ils disent **à quoi** penser. **3 niveaux** : sujets (1), attributs/framing (2), réseaux d'associations NAS (3).
+
+**Argumentation (Werder)** — Stratégie de message basée sur **raisons logiques + preuves**. Utile face à un public sceptique.
+
+**Ashforth & Mael (1989)** — Théorie de l'**identification organisationnelle** : sentiment d'appartenance où l'identité personnelle se confond avec celle de l'entreprise.
+
+**Autopoïèse (Luhmann)** — Capacité d'un système à se **produire et reproduire lui-même** par ses propres opérations. *Exemple* : un groupe WhatsApp actif qui se nourrit de ses propres messages.
+
+**Awareness (Hallahan)** — Premier niveau d'objectif communication : **éveiller l'attention**.
+
+## B
+
+**Baron (2013)** — Théorie de la **nonmarket strategy** : 4I (Issues, Interests, Institutions, Information). Communication = arme stratégique hors-marché.
+
+**Behavioral engagement (Hallahan)** — 4ème niveau d'objectif : **encourager l'action** (achat, signature, partage).
+
+**Benefit (avantage)** — Bénéfice perçu d'un produit. **3 types** : fonctionnel (attributs physiques) / émotionnel (ressenti) / motivation (raison profonde).
+
+**Biais cognitif** — Écart systématique par rapport à la rationalité, exploité par les heuristiques publicitaires.
+
+**Birkigt & Stadler (1986)** — Modèle d'**identité d'entreprise** : 4 piliers (valeurs, communication, comportements, symboles) → image.
+
+**Brief (Rossiter & Percy)** — Document remis à l'agence publicitaire. Structure : pour [cible] / [marque] / pas-accent / mention / trade-off.
+
+**Buyer persona (Pruitt & Adlin, 2006)** — Représentation **semi-fictive** d'un client idéal, basée sur données réelles. *Exemple* : Clara, 19 ans, étudiante, sensible à la bienveillance.
+
+## C
+
+**Campbell & Farrell (2020)** — Typologie d'**influenceurs en 5 catégories** : célébrités, méga, macro, micro, nano.
+
+**Cameron & Quinn (2011)** — **Competing Values Framework** : 4 cultures organisationnelles (Clan, Adhocracy, Market, Hierarchy) sur 2 axes (interne/externe × flexibilité/contrôle).
+
+**Cas Amazon** — Culture **Market** pure, tensions employee well-being / performance, syndicalisation.
+
+**Cas Barilla (2013)** — Crise médiatique LGBT, illustre échec des modèles **press agentry** et de la nonmarket strategy.
+
+**Cas Dove** — Real Beauty depuis 2006, anti-IA en 2024. Illustre Birkigt-Stadler + advocacy + CGU.
+
+**Cas EcoAlf** — Marque éco-engagée (« no Planet B »). Multi-stakeholders, two-way symmetric.
+
+**CGU (Contenu Généré par Utilisateurs / UGC)** — Contenus créés par les utilisateurs eux-mêmes (Zhang et al., 2022). Sollicité ou spontané.
+
+**Clan (culture)** — Culture orientée **interne + flexibilité**. Leader = mentor. *Exemple* : Patagonia.
+
+**Codes binaires (Luhmann)** — Chaque système social a son code (économie = paiement/non-paiement ; médias = info/non-info ; sport = succès/non).
+
+**Communiqué de presse** — Texte factuel adressé aux journalistes pour annonce.
+
+**Communication commerciale (Hutton 1996)** — Bloc 1 : promouvoir produits/marques (publicité, sponsoring, marketing direct).
+
+**Communication non commerciale (Hutton 1996)** — Blocs 2-3 : publicité d'entreprise, investor relations, employee comm, gov affairs, médias, crise.
+
+**Communication interne** — Communication adressée aux **employés**. Outils : intranet, town halls, app, surveys.
+
+**Comportement (pilier Birkigt-Stadler)** — Actions réelles qui doivent être cohérentes avec la communication. Si écart → tromperie.
+
+**Construct (Kelly grid)** — Ce qui **réunit** 2 cartes d'une triade.
+
+**Contrast (Kelly grid)** — Ce qui **distingue** la 3ème carte de la triade.
+
+**Convoyeur** — Élément **symbolique ou visuel** transmettant indirectement le message d'une publicité. *Exemple* : la pomme Nina Ricci, la courbe Fortis.
+
+**Cutlip, Center & Broom (2000-2006)** — Définition de la communication stratégique = fonction de gestion qui maintient les relations mutuelles. Modèle des 4 étapes.
+
+## D
+
+**Dangerous stakeholder (Mitchell, Agle & Wood)** — Pouvoir + urgence, **sans légitimité**. Risque coercitif. *Exemple* : activistes radicaux.
+
+**Definitive stakeholder (Mitchell, Agle & Wood)** — Pouvoir + légitimité + urgence = **priorité absolue**. *Exemple* : ONG environnementale puissante en pleine crise.
+
+**Demanding stakeholder (Mitchell, Agle & Wood)** — Urgence seule, sans pouvoir ni légitimité. *Exemple* : troll médias sociaux.
+
+**Dependent stakeholder (Mitchell, Agle & Wood)** — Légitimité + urgence, sans pouvoir. Dépend d'un avocat. *Exemple* : communautés locales touchées par pollution.
+
+**De Veirman et al. (2017)** — Trop de followers peut **nuire à l'authenticité** d'un influenceur.
+
+**Dialogique (Werder)** — Stratégie de message basée sur **l'échange réel**. Lien avec Grunig two-way symmetric.
+
+**Différentiel sémantique (Osgood)** — Échelle bipolaire (Désagréable ___ : ___ : ___ Agréable) pour mesurer attitudes.
+
+**Discretionary stakeholder (Mitchell, Agle & Wood)** — Légitimité seule. Mérite attention morale sans urgence. *Exemple* : association caritative philanthropique.
+
+**Dominant stakeholder (Mitchell, Agle & Wood)** — Pouvoir + légitimité. Stakeholder classique reconnu. *Exemple* : grand client B2B clé.
+
+**Dormant stakeholder (Mitchell, Agle & Wood)** — Pouvoir seul, non mobilisé. *Exemple* : investisseur passif.
+
+## E
+
+**ELM (Elaboration Likelihood Model) — Petty & Cacioppo (1986)** — Modèle : selon le niveau d'élaboration, on prend la **route centrale** (élab. forte, info) ou la **route périphérique** (élab. faible, heuristique).
+
+**Excellence theory (Grunig)** — Communication excellente = stratégique + identification publics critiques + two-way symmetric + relations long terme basées sur confiance.
+
+## F
+
+**Flagship store** — Magasin emblématique d'une marque qui matérialise son identité. *Exemple* : Dove flagship Self-Esteem en Allemagne.
+
+**Framing** — Cadrage de l'information (niveau 2 agenda-setting). Comment on **présente** un sujet.
+
+**Freeman (1984)** — Définition partie prenante = tout groupe qui affecte ou est affecté par l'organisation.
+
+## G
+
+**Gatekeeping (White, Shoemaker)** — Processus de **filtrage** de l'information par journalistes/éditeurs.
+
+**Grunig & Hunt (1984)** — **4 modèles de RP** : Press agentry, Public information, Two-way asymmetric, Two-way symmetric.
+
+**Grunig (1993)** — Image = impression créée à un moment et un niveau d'abstraction particulier.
+
+## H
+
+**Hallahan (2014)** — **5 types d'objectifs** de communication : awareness, information, persuasion, engagement, advocacy.
+
+**Hero Product / Hero Persona (Rossiter & Percy)** — Choix créatif d'agence : valoriser le **produit** comme héros, ou l'**usager**.
+
+**Heuristique publicitaire (Rossiter & Percy)** — **Raccourci mental** utilisé pour juger une pub. En anglais : « advertising appeal ». Types : témoignage, célébrité, statut, émotion, problème visible, humour.
+
+**Hierarchy (culture)** — Culture **interne + contrôle**. Leader = coordinateur. *Exemple* : administration publique, banque traditionnelle.
+
+**Hutton (1996)** — Distinction **commercial / non-commercial** dans la communication.
+
+## I
+
+**Identification organisationnelle** — *Voir Ashforth & Mael (1989)* et *Smidts et al. (2001)*.
+
+**Identité d'entreprise** — **« Qui nous voulons être »** (Albert & Whetten, 1985). Centrale, distinctive, durable.
+
+**Image d'entreprise** — Ensemble des **perceptions** des parties prenantes (Gray & Balmer 1998 ; Cornelissen 2000).
+
+**Inbound (marketing entrant)** — Stratégie **pull** : on attire le client via du contenu pertinent. *Modèle digital*.
+
+**Influenceur** — Voir Campbell & Farrell. 5 types selon followers ; 2 sous-types selon rôle (informateur vs divertisseur).
+
+**Informateur (informer)** — Influenceur qui adopte le **rôle d'expert** et délivre une valeur **utilitaire** (McCracken 1989).
+
+**Informative (Werder)** — Stratégie de message neutre, basée sur faits.
+
+**INSTITUTIONNEL (Lindenmann)** — 4ème niveau de KPI : impact organisationnel durable (réputation, license to operate).
+
+## J
+
+**Justice (risque éthique)** — Stéréotypes, discrimination. 1 des 4 risques de la pub digitale.
+
+## K
+
+**Kelly Repertory Grid (KRG) — Kelly (1955)** — Méthode **qualitative projective** : 7-10 triades de cartes → construct/contrast → carte cognitive de l'image.
+
+**Kim, Ni & Sha (2008)** — Segmentation publique en 4 types : non-public, latent, aware, active.
+
+**KPI (Key Performance Indicator)** — Indicateur quantifiable du succès. Voir Lindenmann pour les 4 niveaux.
+
+**Krone, Jablin & Putnam (1987)** — **7 perspectives** sur la communication organisationnelle : mécaniste, psychologique, interprétative-symbolique, systémique-interactionnelle, culturelle, critique, féministe.
+
+## L
+
+**License to operate (van Riel & Fombrun)** — Légitimité sociale qui autorise l'entreprise à opérer. Objectif ultime de la communication stratégique.
+
+**Likert** — Échelle d'attitude 1-5 ou 1-7 (« Pas d'accord → D'accord »).
+
+**Lindenmann (2006)** — **Pyramide d'évaluation** des KPIs : OUTPUT → OUT-TAKE → OUTCOME → INSTITUTIONNEL.
+
+**Luhmann (Niklas)** — Théorie des systèmes : société = communications, autopoïèse, codes binaires.
+
+## M
+
+**Market (culture)** — Culture **externe + contrôle**. Leader = compétiteur. *Exemple* : Amazon, GE Welch-era.
+
+**Matrice pouvoir/intérêt (Mendelow, 1991)** — Outil de cartographie stakeholders : 4 quadrants (key players, keep satisfied, keep informed, minimum effort).
+
+**McCombs (2008)** — Voir agenda-setting (3 niveaux).
+
+**McCracken (1989)** — Théorie des **endosseurs** : transfert de sens du modèle (célébrité, informateur) au produit.
+
+**Media kit (dossier de presse)** — Dossier enrichi (contexte, photos, biographies, data) remis aux journalistes.
+
+**Mendelow (1991)** — Voir Matrice pouvoir/intérêt.
+
+**Mitchell, Agle & Wood (1997)** — Typologie stakeholders en **7 types** selon 3 attributs (pouvoir, légitimité, urgence).
+
+**Modèle outbound** — *Voir Outbound*.
+
+## N
+
+**Nano-influenceur** — < 10 K followers. Très ciblé, proximité personnelle (Campbell & Farrell, 2020).
+
+**NAS (Network Agenda Setting)** — 3ème niveau d'agenda-setting : réseau d'associations entre sujets (McCombs, 2008).
+
+**Newsworthiness** — Critères qui rendent une info digne d'être publiée (actualité, conflit, proximité, émotion, etc.).
+
+**Nonmarket strategy (Baron, 2013)** — Stratégie hors-marché : gérer Issues, Interests, Institutions, Information.
+
+**Non-malfaisance (risque éthique)** — Promouvoir des comportements qui font du mal. 1 des 4 risques pub digitale.
+
+## O
+
+**OCAI (Cameron & Quinn)** — Organizational Culture Assessment Instrument : questionnaire pour cartographier culture actuelle vs désirée.
+
+**Osgood** — Voir Différentiel sémantique.
+
+**Outbound (marketing sortant)** — Stratégie **push** : l'entreprise pousse le message vers le client. *Modèle traditionnel*.
+
+**OUTCOME (Lindenmann)** — 3ème niveau KPI : **changement** d'attitude / comportement / opinion.
+
+**OUTPUT (Lindenmann)** — 1er niveau KPI : **mesures de production** (nb posts, reach, impressions).
+
+**OUT-TAKE (Lindenmann)** — 2ème niveau KPI : **attention**, mémorisation (recall, recognition, engagement).
+
+## P
+
+**Partie prenante** — Voir Stakeholder, Freeman (1984), Mitchell-Agle-Wood (1997).
+
+**Persuasion (Werder)** — Stratégie de message qui mobilise émotion et valeurs.
+
+**Petty & Cacioppo (1986)** — Voir ELM.
+
+**Pouvoir (Mitchell-Agle-Wood)** — Capacité d'un stakeholder à imposer sa volonté à l'organisation.
+
+**Press agentry (Grunig & Hunt)** — Modèle 1 : unidirectionnel, persuasion par demi-vérités. *Exemple* : sport, spectacle.
+
+**Press tour** — Tournée presse pour relation long terme avec journalistes-clés.
+
+**Pruitt & Adlin (2006)** — Voir Buyer persona.
+
+**Public active (Kim-Ni-Sha)** — Public engagé qui cherche info et agit.
+
+**Public aware (Kim-Ni-Sha)** — Public conscient mais passif.
+
+**Public information (Grunig & Hunt)** — Modèle 2 : unidirectionnel, info vraie sans persuasion. *Exemple* : université, ONG.
+
+**Public latent (Kim-Ni-Sha)** — Public touché sans en avoir conscience.
+
+## R
+
+**Real Beauty (Dove)** — Campagne emblématique depuis 2006. Anti-stéréotypes, body positive, anti-IA (2024).
+
+**Recall (rappel)** — Capacité à se souvenir d'un message sans aide externe. KPI OUT-TAKE.
+
+**Recognition (reconnaissance)** — Capacité à reconnaître un message déjà vu. KPI OUT-TAKE.
+
+**Ren et al. (2023)** — Followers ≠ influence. La vraie influence dépend de l'engagement et de l'authenticité.
+
+**Réputation** — Évaluation globale et durable de l'entreprise par ses publics. KPI INSTITUTIONNEL.
+
+**Rossiter & Percy (1997)** — Théorie publicitaire fondatrice : pub = persuasion indirecte. Structure du brief.
+
+**Route centrale (ELM)** — Traitement attentif d'un message (élab. forte). Faut info, args.
+
+**Route périphérique (ELM)** — Traitement distrait (élab. faible). Faut heuristique, cue.
+
+## S
+
+**SMART (objectif)** — Spécifique, Mesurable, Atteignable, Réaliste, Temporel.
+
+**Smith (2017)** — Modèle « Strategic Planning for PR » : Formative research → Strategy → Tactics → Evaluative research.
+
+**Smidts, Pruyn & van Riel (2001)** — L'identification organisationnelle dépend de comm interne perçue + prestige perçu + distinctivité.
+
+**Stakeholder** — Voir Partie prenante.
+
+**Symbole (pilier Birkigt-Stadler)** — Représentation tangible (logo, design) d'une réalité abstraite. *Exemple* : la colombe Dove.
+
+## T
+
+**Témoignage client (heuristique)** — Preuve sociale : « d'autres ont testé ».
+
+**Town hall meeting** — Réunion CEO-employés, idéalement two-way symmetric.
+
+**Trade-off (brief)** — L'avantage que la marque ne donne pas (contrepartie assumée). 3ème élément du brief Rossiter & Percy.
+
+**Two-way asymmetric (Grunig & Hunt)** — Modèle 3 : bidirectionnel, persuasion scientifique (data + attitudes du public).
+
+**Two-way symmetric (Grunig & Hunt)** — Modèle 4 : bidirectionnel, négociation, compréhension mutuelle. *Excellence Grunig*.
+
+## U
+
+**UGC** — Voir CGU.
+
+**Urgence (Mitchell-Agle-Wood)** — Sensibilité temporelle + criticité de la revendication d'un stakeholder.
+
+## V
+
+**Valeurs (pilier Birkigt-Stadler)** — Croyances **centrales, distinctives, durables** (Albert & Whetten 1985). **3-5 max**. Définit « qui nous voulons être ».
+
+**van Riel & Fombrun (2007)** — Communication stratégique = orchestrer toute la comm pour obtenir license to operate.
+
+## W
+
+**Werder (2014)** — **4 stratégies de message** : informative / argumentation / persuasion / dialogique.
+
+**Woke-washing** — Critique : entreprise qui adopte un discours progressiste sans changement réel de pratiques.
+
+## Y
+
+**Yildirim et al. (2021) / Strycharz & Duivenvoorde (2021)** — **4 risques éthiques** de la pub digitale : honnêteté, autonomie, justice, non-malfaisance.
+
+## Z
+
+**Zhang et al. (2022)** — Définition du **CGU/UGC** : contenus créés par utilisateurs (sollicités ou spontanés).

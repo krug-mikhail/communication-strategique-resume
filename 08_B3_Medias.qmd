@@ -1,0 +1,204 @@
+---
+title: "7 · Relation médias (agenda-setting)"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+Les médias **n'ont pas le pouvoir de dicter ce que l'on pense, mais celui de dicter ce à quoi on pense** (McCombs). 3 niveaux d'agenda-setting (objets, attributs, réseaux). Le gatekeeping filtre l'information. Outils du communicant : communiqué, media kit, press tour. **Cas Barilla 2013** : une déclaration LGBT mal calibrée provoque une crise médiatique.
+:::
+
+## La théorie de l'agenda-setting (McCombs, 2008)
+
+::: {.callout-important}
+## Principe fondateur
+**McCombs & Shaw (1972)** : *« Les médias n'ont pas le pouvoir de dire aux gens **ce qu'ils doivent penser**, mais ils ont le pouvoir formidable de dire aux gens **à quoi ils doivent penser**. »*
+
+→ Les médias **structurent l'agenda public** (= la liste des sujets dont on parle).
+:::
+
+### Les 3 niveaux d'agenda-setting (McCombs, 2008)
+
+| Niveau | Objet d'agenda | Question | Exemple |
+|---|---|---|---|
+| **1er niveau** | **Saillance des sujets** (objets, issues) | De quoi parle-t-on ? | Climat, inflation, immigration |
+| **2ème niveau** | **Cadrage des attributs** (framing) | **Comment** en parle-t-on ? | Climat = « urgence » ou « idéologie » ? |
+| **3ème niveau** | **Network Agenda Setting (NAS)** | Comment les sujets sont-ils **connectés entre eux** dans l'esprit du public ? | Climat + migration + sécurité = réseau d'idées associées |
+
+::: {.callout-tip collapse="true"}
+## En simple
+- **Niveau 1** : « On parle de Macron. »
+- **Niveau 2** : « On en parle comme d'un « banquier hors-sol » ou d'un « pragmatique ». »
+- **Niveau 3** : « Le sujet Macron est lié dans nos têtes à l'Europe, à l'immigration, aux retraites. »
+:::
+
+### Pourquoi c'est central pour les RP
+
+::: {.callout-important}
+**Implication stratégique pour le communicant** : pour gagner de la visibilité, il faut **placer son sujet** dans l'agenda médiatique (niveau 1), **influencer le cadrage** (niveau 2), et **maîtriser les associations** sémantiques (niveau 3).
+:::
+
+## Influence média → public ET public → média
+
+L'agenda-setting est **bidirectionnel** (depuis les médias sociaux) :
+
+```
+   MÉDIAS              ←→         PUBLIC
+   (gatekeepers)                  (audiences actives)
+            ↑                ↓
+      RP / Comm strat   Médias sociaux, viralité
+```
+
+| Direction classique | Direction inversée (depuis Twitter/X, TikTok) |
+|---|---|
+| Médias → public (top-down) | Public → médias (bottom-up) : trending topics dictent ensuite la une |
+
+→ **Reverse agenda-setting** : les médias traditionnels suivent souvent les tendances des plateformes sociales.
+
+## Gatekeeping
+
+::: {.callout-important}
+## Gatekeeping (White, 1950 ; Shoemaker)
+Processus de **sélection** et **filtrage** de l'information par les journalistes/éditeurs. Ils décident :
+
+- **Quoi publier** (et quoi ignorer)
+- **Comment cadrer** (ton, angle, sources mobilisées)
+- **Où placer** (une, brève, dossier)
+:::
+
+### Critères de newsworthiness
+
+Pour passer le gatekeeper, une info doit avoir au moins un de ces traits :
+
+| Critère | Description |
+|---|---|
+| **Actualité** | Récent, événementiel |
+| **Proximité** | Géographique, culturelle, émotionnelle |
+| **Conséquences** | Affecte beaucoup de gens |
+| **Personnalisation** | Histoires humaines, célébrités |
+| **Conflit** | Tension, opposition, débat |
+| **Anormalité** | Rare, surprenant, inattendu |
+| **Émotion** | Indignation, compassion, peur |
+
+## Rôle des relations presse
+
+| Outil | Quand l'utiliser ? | Objectif principal |
+|---|---|---|
+| **Communiqué de presse** | Annonce factuelle (lancement, résultats, nomination) | Info claire, prête à reprendre par journalistes |
+| **Media kit** (dossier de presse) | Contexte enrichi (background, photos, biographies, data) | Faciliter le travail du journaliste sur des sujets riches |
+| **Press tour** (tournée presse) | Présentation produit/site/lieu en exclusivité | Construire relation long terme avec journalistes-clés |
+| **Embargo** | Info pré-publication confiée sous condition | Permettre traitement préparé sans concurrence |
+| **Conférence de presse** | Annonce majeure, crise | Briefing collectif, contrôle du message |
+| **Op-ed / tribune** | Prise de position publique signée par dirigeant | Influence agenda + cadrage (niveau 1 et 2) |
+
+::: {.callout-warning}
+## Pièges classiques en presse
+- **Sur-communiquer** : 5 communiqués/semaine = personne ne lit.
+- **Ignorer journalistes** : pas de relation = pas de coup de fil quand crise.
+- **Embargo cassé** : grave atteinte à la confiance.
+- **Mensonge factuel** : un seul = relation détruite à vie.
+:::
+
+## Baron (2013) — Nonmarket strategy
+
+::: {.callout-important}
+## Définition
+**Nonmarket strategy** (Baron, 2013) = stratégie d'entreprise hors du marché concurrentiel, qui vise à gérer les **interactions avec les acteurs hors-marché** : gouvernements, médias, ONG, opinion publique.
+
+Composée de :
+- **Issues** : enjeux publics affectant l'entreprise (régulation, perception).
+- **Interests** : qui veut quoi parmi les stakeholders non-marchands.
+- **Institutions** : règles formelles (lois) et informelles (normes sociales).
+- **Information** : qui sait quoi, qui peut convaincre.
+:::
+
+### Lien avec la communication stratégique
+
+| Stratégie marché | Stratégie non-marché |
+|---|---|
+| Produits, prix, distribution, marketing | Lobbying, relations médias, advocacy, CSR |
+| Public = clients | Publics = stakeholders politiques, ONG, médias |
+| Objectif = parts de marché | Objectif = **license to operate** |
+
+→ La fonction RP est au cœur de la **nonmarket strategy** : elle construit la **légitimité publique** (cf. van Riel & Fombrun, 2007).
+
+## Cas Barilla (2013) — anatomie d'une crise médiatique
+
+::: {.callout-important}
+## Le cas en bref
+**Septembre 2013** : Guido Barilla, président du groupe italien Barilla, déclare en interview radio : *« Je ne ferais jamais une publicité avec une famille homosexuelle… Pour nous, la famille reste celle traditionnelle… Si les gays ne sont pas d'accord, ils peuvent manger d'autres pâtes. »*
+
+→ Tempête médiatique mondiale en 48h. #BoycottBarilla en tête des trending topics. Pertes commerciales. Réputation effondrée.
+:::
+
+### Analyse par les théories du cours
+
+| Théorie | Lecture du cas Barilla |
+|---|---|
+| **Agenda-setting (1er niveau)** | Barilla a **placé son nom** dans l'agenda médiatique mondial, mais **en négatif** |
+| **Agenda-setting (2ème niveau)** | Cadrage médiatique = « marque homophobe », « entreprise rétrograde » — Barilla a perdu le contrôle du framing |
+| **Agenda-setting (3ème niveau)** | Réseau d'associations : Barilla ↔ homophobie ↔ Italie conservatrice ↔ boycott |
+| **Birkigt-Stadler** | **Symbole** (logo) et **comportement** (politiques RH) opposés à valeurs annoncées → contradiction visible |
+| **Grunig (excellence)** | Communication **press agentry** (déclaration unilatérale) là où il aurait fallu **two-way symmetric** (dialogue préalable) |
+| **Mitchell-Agle-Wood** | LGBT + alliés sont devenus **definitive stakeholders** (3 attributs) qui n'avaient pas été pris en compte |
+| **Nonmarket strategy (Baron)** | Échec total : pas d'anticipation des enjeux **non-marchands** (droits, valeurs sociétales) |
+
+### Réponse de Barilla — étapes de la sortie de crise
+
+1. **Excuses publiques** de Guido Barilla (vidéo, réseaux sociaux, presse).
+2. **Création d'un Diversity & Inclusion Board** avec experts externes.
+3. **Politiques RH inclusives** documentées et auditées.
+4. **Communication transparente** sur les progrès (rapports annuels).
+5. **Re-classement** progressif aux indices LGBT (Human Rights Campaign : score passé de 0 à 100 entre 2013 et 2019).
+
+::: {.callout-warning}
+## Leçons du cas Barilla
+1. **Une déclaration spontanée du dirigeant peut détruire la marque** en 24h.
+2. La presse a un **pouvoir d'agenda massif** (1er+2ème niveau) — incontrôlable une fois lancé.
+3. La **sortie de crise** suppose des **comportements** réels (pilier 3 Birkigt-Stadler), pas seulement des déclarations.
+4. Réputation **se reconstruit en années**, pas en mois.
+:::
+
+## Stratégies de crise médiatique
+
+| Type de réponse | Logique | Exemple |
+|---|---|---|
+| **Dénégation** | Nier les faits | Risqué si preuves |
+| **Justification** | Reconnaître + minimiser | « C'était mal compris » |
+| **Excuses** | Reconnaître + s'excuser + agir | Barilla 2013 |
+| **Réparation** | Action de fond visible | Diversity Board Barilla |
+| **Silence** | Ne pas alimenter | Marche rarement à l'ère médias sociaux |
+
+## Outils pour gérer l'agenda en pratique
+
+### Le bon communicant fait
+
+1. **Cartographier** les journalistes/médias clés par secteur.
+2. **Établir des relations** long terme (déjeuners, briefings off-the-record).
+3. **Préparer un media kit** mis à jour en permanence.
+4. **Briefer les porte-parole** avant interviews (Q&A, messages-clés).
+5. **Anticiper** : monitoring presse, alerts, scan social media.
+6. **Prévoir un crisis playbook** avec scénarios pré-rédigés.
+
+### Ce qu'il ne fait JAMAIS
+
+- Mentir.
+- Ignorer un journaliste.
+- Casser un embargo.
+- Refuser de répondre publiquement en crise (le silence aggrave).
+- Improviser sans messages-clés validés.
+
+::: {.callout-tip collapse="true"}
+## Lien avec le modèle Grunig
+La relation presse la plus saine se rapproche du **two-way symmetric** : confiance, dialogue, transparence. Les RP **press agentry** (manipuler le journaliste, demi-vérités) finissent par détruire la relation et la marque.
+:::
+
+::: {.callout-note}
+## Récapitulatif Ch.7 — Relation médias
+- **McCombs (2008)** : agenda-setting à **3 niveaux** : sujets (1) → attributs/framing (2) → réseaux NAS (3)
+- **Gatekeeping** : journalistes filtrent selon newsworthiness (actu, proximité, conflit, émotion, etc.)
+- **Reverse agenda-setting** depuis médias sociaux : public → médias
+- **Outils RP** : communiqué, media kit, press tour, op-ed, conférence presse
+- **Baron (2013)** Nonmarket strategy : **4I** (Issues, Interests, Institutions, Information)
+- **Cas Barilla 2013** : crise via déclaration spontanée → agenda négatif tous niveaux → sortie en années via comportements réels
+- **Crise** : 5 stratégies (dénégation, justification, excuses, réparation, silence)
+:::

@@ -1,0 +1,211 @@
+---
+title: "4 · Analyse des parties prenantes"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+Une **partie prenante** = tout groupe qui **affecte** ou **est affecté** par l'organisation (Freeman, 1984). Pour bien communiquer en mode non commercial, il faut d'abord **cartographier** (matrice de Mendelow / typologie Mitchell-Agle-Wood) et **segmenter** (Kim-Ni-Sha). L'horizon visé : le modèle **two-way symmetric** d'excellence (Grunig).
+:::
+
+## Définition de partie prenante
+
+| Auteur | Définition |
+|---|---|
+| **Freeman (1984)** | Tout groupe ou individu qui peut **affecter** ou **être affecté** par la réalisation des objectifs de l'organisation. |
+| **Clarkson (1995)** | Personne ou groupe ayant un **enjeu** (claim, interest) — actuel ou potentiel — dans l'organisation. |
+| **Donaldson & Preston (1995)** | Identifiable par son **intérêt légitime** dans les activités de l'entreprise. |
+| **Grunig (théorie de l'excellence)** | Public **stratégique** = groupe avec lequel l'organisation a une **relation** (à construire, maintenir ou réparer). |
+
+::: {.callout-important}
+## À retenir
+**Partie prenante ≠ public** (au sens marketing). Une partie prenante a un **enjeu structurel** (financier, social, légitimité) — elle peut bloquer la « **license to operate** » (van Riel & Fombrun, 2007).
+:::
+
+### Catégories typiques
+
+| Interne | Externe primaire | Externe secondaire |
+|---|---|---|
+| Employés | Clients/consommateurs | Médias |
+| Dirigeants | Fournisseurs | ONG, activistes |
+| Actionnaires | Investisseurs | Régulateurs/gouvernement |
+| Syndicats | Communautés locales | Concurrents |
+
+## Modèle 1 — Matrice pouvoir/intérêt (Mendelow, 1991)
+
+Classique de la planification stratégique. **2 axes** : **pouvoir** d'influencer × **intérêt** dans le projet.
+
+```
+              FORT INTÉRÊT
+                  │
+   KEEP INFORMED  │  KEY PLAYERS
+   (informer)     │  (gérer étroitement)
+                  │
+  ────────────────┼────────────────
+                  │              FORT POUVOIR
+   MIN. EFFORT    │  KEEP SATISFIED
+   (surveiller)   │  (maintenir
+                  │   satisfait)
+                  │
+              FAIBLE INTÉRÊT
+```
+
+| Quadrant | Stratégie | Exemple |
+|---|---|---|
+| **Key players** (haut pouvoir + haut intérêt) | **Gérer étroitement** — dialogue actif | Investisseurs majoritaires, syndicats |
+| **Keep satisfied** (haut pouvoir + faible intérêt) | Maintenir satisfait, éviter conflit | Régulateurs, gouvernement |
+| **Keep informed** (faible pouvoir + haut intérêt) | Informer régulièrement | Employés non-cadres, communautés locales |
+| **Minimum effort** (faible pouvoir + faible intérêt) | Surveiller | Public général |
+
+::: {.callout-warning}
+## Limites
+- Matrice **statique** (les positions évoluent avec le contexte).
+- Ne capte pas la **légitimité morale** ni l'**urgence** (→ Mitchell, Agle & Wood corrige cela).
+:::
+
+## Modèle 2 — Mitchell, Agle & Wood (1997) — typologie en 7 types
+
+::: {.callout-important}
+## Modèle de référence du cours
+Mitchell, Agle & Wood (1997) classent les parties prenantes selon **3 attributs** :
+
+1. **Pouvoir** : capacité à imposer sa volonté à l'organisation.
+2. **Légitimité** : reconnaissance sociale/morale de la revendication.
+3. **Urgence** : nécessité d'attention immédiate (sensibilité temporelle + criticité).
+
+→ La combinaison de ces 3 attributs définit **7 types** + 1 non-partie prenante.
+:::
+
+```
+               POUVOIR
+                  │
+         (1)──────┼──────(5)
+        DORMANT   │   DOMINANT
+                  │       │
+       ───────────┼───────┼─────── URGENCE
+                  │       │
+         (3)──────┴──────(4)
+       DEMANDING  │  DANGEROUS
+                  │   (7) DEFINITIVE
+              LÉGITIMITÉ        ← (6) DEPENDENT
+                            ← (2) DISCRETIONARY
+```
+
+### Les 7 types (à connaître)
+
+| Type | Attributs | Caractéristiques | Stratégie |
+|---|---|---|---|
+| **1. Dormant** | Pouvoir seul | Capacité d'action mais pas mobilisée | Surveiller (peut se réveiller) |
+| **2. Discretionary** | Légitimité seule | Mérite l'attention morale mais sans urgence | Engagement volontaire (philanthropie) |
+| **3. Demanding** | Urgence seule | Crie fort mais sans pouvoir ni légitimité | Filtrer (parfois ignorer) |
+| **4. Dangerous** | Pouvoir + urgence | **Sans légitimité** → coercitif, parfois violent | Désamorcer / sécuriser |
+| **5. Dominant** | Pouvoir + légitimité | Stakeholder classique reconnu | Engagement proactif |
+| **6. Dependent** | Légitimité + urgence | **Pas de pouvoir** → dépend d'un avocat | Protéger, donner voix |
+| **7. Definitive** | **3 attributs** | **Stakeholder prioritaire absolu** | Réponse immédiate, action de fond |
+
+::: {.callout-tip collapse="true"}
+## Exemples concrets
+- **Dormant** : un investisseur passif qui détient des parts mais n'agit pas.
+- **Discretionary** : une association caritative que tu sponsorises par choix éthique.
+- **Demanding** : un troll twitter qui spam ta marque sans audience.
+- **Dangerous** : un groupe d'activistes radicaux qui bloque l'usine.
+- **Dominant** : un grand client B2B qui pèse 30% du CA.
+- **Dependent** : des communautés locales touchées par la pollution, qui dépendent d'ONG pour avoir une voix.
+- **Definitive** : une ONG environnementale **puissante**, **légitime**, qui dénonce un scandale **urgent** → priorité absolue.
+:::
+
+::: {.callout-warning}
+## Piège examen
+Mitchell, Agle & Wood = **dynamique** : un stakeholder **demanding** peut devenir **definitive** s'il acquiert pouvoir et légitimité (ex: une ONG qui devient médiatique → légitime → puissante).
+:::
+
+## Modèle 3 — Théorie de l'excellence (Grunig)
+
+::: {.callout-important}
+**Excellence theory (Grunig & Grunig, 2008 ; Grunig 1992)** : la communication est **excellente** quand elle :
+
+1. Est **stratégique** (alignée sur la stratégie de l'organisation).
+2. Identifie les **publics stratégiques** (= les parties prenantes critiques).
+3. Pratique la **communication bidirectionnelle symétrique** (two-way symmetric).
+4. Vise des relations de **long terme**, basées sur la **confiance**, la **réciprocité** et la **compréhension mutuelle**.
+:::
+
+| Étape | Question |
+|---|---|
+| 1. Identification | Qui sont nos publics stratégiques ? |
+| 2. Segmentation | Comment les regrouper selon leur relation au problème ? |
+| 3. Engagement | Quelle stratégie de communication symétrique ? |
+| 4. Évaluation | Quelle qualité de relation (trust, satisfaction) ? |
+
+→ Excellence theory **rejette la persuasion unilatérale** : la valeur durable se crée par la **négociation** et le **dialogue**.
+
+## Modèle 4 — Segmentation publique de Kim, Ni & Sha (2008)
+
+Adaptation contemporaine de la **Situational Theory of Publics** (Grunig). Distingue **4 types de publics** selon leur **rapport au problème** :
+
+| Type | Reconnaissance problème | Niveau d'implication | Comportement |
+|---|---|---|---|
+| **Non-public** | Faible | Faible | Indifférent |
+| **Public latent** | Faible | Modéré | Touché sans le savoir |
+| **Public aware** | Forte | Faible-modéré | Conscient mais passif |
+| **Public active** | **Forte** | **Forte** | Cherche info, agit, organise |
+
+::: {.callout-tip collapse="true"}
+## En simple
+Les publics ne sont pas figés. Quand un problème éclate (ex: pollution, scandale RH), un **non-public** peut devenir **active** en quelques jours via les médias sociaux.
+:::
+
+### Implications stratégiques (Kim-Ni-Sha)
+
+- **Public latent** → **informer** pour faire émerger une conscience.
+- **Public aware** → **engager** pour transformer en allié.
+- **Public active** → **dialoguer** pour gérer (ou cogérer) le problème.
+
+## Cas EcoAlf — illustration Bloc 2
+
+::: {.callout-important}
+## Le cas en bref
+**EcoAlf** est une marque espagnole de mode développée à partir de **plastique recyclé issu des océans**. Sa valeur centrale : « **Because there is no Planet B** ».
+
+Sa communication non commerciale gère :
+- **Consommateurs conscients** (definitive stakeholder)
+- **Pêcheurs partenaires** (dependent stakeholder qui dépend du modèle EcoAlf)
+- **ONG environnementales** (dominant/definitive selon visibilité)
+- **Régulateurs** (keep satisfied)
+- **Médias** (relais d'influence)
+:::
+
+### Pourquoi EcoAlf est intéressant pour le cours
+
+1. **Image construite par les comportements** (collecte plastique réelle, traçabilité) — pas seulement par publicité.
+2. **Communication bidirectionnelle symétrique** : co-construction avec pêcheurs, fondations, scientifiques.
+3. **Risque advocacy** assumé : revendiquer « no Planet B » oblige EcoAlf à une cohérence totale.
+
+::: {.callout-warning}
+## Question type EcoAlf
+« Identifiez 4 parties prenantes critiques d'EcoAlf et classez-les selon Mitchell-Agle-Wood. »
+
+Réponse cadre :
+- Pêcheurs = **dependent** (légitime + urgent, peu de pouvoir individuel).
+- ONG environnementales = **definitive** (les 3 attributs).
+- Régulateurs UE = **dominant** (pouvoir + légitimité).
+- Consommateurs conscients = **definitive** (3 attributs s'ils s'organisent).
+:::
+
+## Synthèse — quel modèle pour quoi ?
+
+| Question | Modèle |
+|---|---|
+| Qui sont mes parties prenantes les plus importantes ? | Mendelow (pouvoir/intérêt) |
+| Comment prioriser **fin** entre stakeholders ? | Mitchell, Agle & Wood (7 types) |
+| Quel **niveau de relation** je vise ? | Grunig (excellence, two-way symmetric) |
+| Quel **comportement** attendre selon l'engagement ? | Kim, Ni & Sha (segmentation publique) |
+
+::: {.callout-note}
+## Récapitulatif Ch.4 — Parties prenantes
+- **Partie prenante** (Freeman) = affecte ou est affecté par l'organisation
+- **Mendelow** : matrice pouvoir × intérêt → 4 quadrants
+- **Mitchell, Agle & Wood (1997)** : **3 attributs** (pouvoir, légitimité, urgence) → **7 types** + non-PP. **Definitive** = 3 attributs = priorité absolue
+- **Excellence theory (Grunig)** : communication stratégique = two-way symmetric, relations de confiance
+- **Kim, Ni & Sha (2008)** : 4 types de publics (non-public → latent → aware → active)
+- **Cas EcoAlf** : « no Planet B », gestion multi-stakeholders, advocacy assumée
+:::

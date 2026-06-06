@@ -1,0 +1,195 @@
+---
+title: "Format examen (preshot)"
+---
+
+::: {.callout-tip}
+## Ce chapitre en 1 ligne
+Format exact : **25 questions, 60 pts** (15 QCM contenu × 1pt + 9 QCM réflexion × 4pts + 1 élaboration × 9pts). Note = ((SCORE × 5/60) + 1). Pour réussir : **≥ 36 / 60**. Mon analyse des sujets probables est ici.
+:::
+
+## Le format confirmé
+
+| Type | Nb | Points/Q | Total | Caractère |
+|---|---|---|---|---|
+| **QCM contenu** | **15** (5/bloc) | 1 | 15 | Définitions, théories, auteurs |
+| **QCM réflexion** | **9** (3/bloc) | 4 | 36 | Application des cadres à un cas |
+| **Question d'élaboration** | **1** | 9 | 9 | Création à partir des cadres, transversale au cours |
+| **TOTAL** | **25** | | **60** | |
+
+**Note finale (max 6)** = **((SCORE × 5 / 60) + 1)**
+- 36 / 60 → 4 (réussite)
+- 48 / 60 → 5
+- 60 / 60 → 6
+
+::: {.callout-warning}
+## Le piège-budget de temps
+Question d'élaboration = **9 pts mais beaucoup de temps**. Garde **20-25 min minimum** dessus. QCM = **vite mais correct**.
+:::
+
+## Distribution probable par bloc et par théorie
+
+### Bloc 1 — communication commerciale (8 questions = 5 contenu + 3 réflexion)
+
+| Probabilité | Théorie | Type question attendue |
+|---|---|---|
+| **TRÈS forte** | 4 modèles Grunig & Hunt | QCM contenu : « Le modèle X est-il bidirectionnel/persuasif ? » |
+| **TRÈS forte** | Birkigt-Stadler 4 piliers | QCM contenu : identifier les piliers + réflexion sur cas Dove |
+| **TRÈS forte** | Modèle outbound vs inbound | QCM contenu : différencier les 2 modèles |
+| **Forte** | 5 catégories influenceurs (Campbell & Farrell) | QCM contenu : « Un nano-influenceur a combien de followers ? » |
+| **Forte** | ELM Petty & Cacioppo | QCM réflexion : « Cette pub vise quelle route ? » |
+| **Forte** | 4 risques éthiques digitaux | QCM réflexion sur cas |
+| Moyenne | Kelly grid (construct/contrast) | QCM contenu sur méthode |
+| Moyenne | Brief Rossiter & Percy | QCM réflexion : structurer un brief |
+
+### Bloc 2 — parties prenantes (8 questions = 5 contenu + 3 réflexion)
+
+| Probabilité | Théorie | Type question attendue |
+|---|---|---|
+| **TRÈS forte** | Mitchell-Agle-Wood (7 types) | QCM contenu : « Quel type combine pouvoir+légitimité ? » |
+| **TRÈS forte** | Hallahan (5 objectifs) | QCM contenu : « Quel niveau = mobilisation ? » |
+| **TRÈS forte** | Lindenmann (4 niveaux KPIs) | QCM contenu : « Reach est quel niveau ? » |
+| **Forte** | Werder (4 stratégies messaging) | QCM réflexion : « Quelle stratégie pour ce public ? » |
+| **Forte** | Excellence theory Grunig | QCM réflexion |
+| **Forte** | Plan 4 étapes Smith | QCM contenu |
+| Moyenne | Kim-Ni-Sha (segmentation publics) | QCM contenu |
+| Moyenne | Mendelow (matrice pouvoir/intérêt) | QCM contenu |
+
+### Bloc 3 — employés + médias (8 questions = 5 contenu + 3 réflexion)
+
+| Probabilité | Théorie | Type question attendue |
+|---|---|---|
+| **TRÈS forte** | Cameron & Quinn CVF (4 cultures) | QCM contenu + réflexion cas Amazon |
+| **TRÈS forte** | McCombs agenda-setting (3 niveaux) | QCM contenu + réflexion cas Barilla |
+| **TRÈS forte** | Krone-Jablin-Putnam (7 perspectives) | QCM contenu (identifier perspective) |
+| **Forte** | Cas Barilla 2013 | QCM réflexion : analyse via théories |
+| **Forte** | Identification Smidts | QCM contenu |
+| **Forte** | Baron (Nonmarket 4I) | QCM contenu : « Quel I = règles formelles ? » |
+| Moyenne | Gatekeeping | QCM contenu |
+| Moyenne | Stratégies de crise | QCM réflexion |
+
+## Stratégie pour la question d'élaboration
+
+::: {.callout-important}
+## Structure gagnante en 3 paragraphes (3 pts/paragraphe)
+1. **Analyse du cas** (3 pts) — décrire la situation, identifier les enjeux, les parties prenantes.
+2. **Cadre théorique mobilisé** (3 pts) — citer **au moins 2 théories** du cours (avec auteurs), expliquer **pourquoi** elles s'appliquent.
+3. **Recommandations** (3 pts) — actions concrètes alignées sur les théories. Idéalement : 1 recommandation par étape (objectif Hallahan, message Werder, KPI Lindenmann).
+:::
+
+### Exemple d'application
+
+> **Sujet** : « Imaginez que vous êtes responsable communication d'une marque de cosmétique qui veut lancer une campagne anti-IA dans la beauté. Comment procédez-vous ? »
+
+**§ 1 — Analyse**
+> Une telle campagne s'inscrit dans la **publicité advocacy** (Bloc 1) : la marque prend publiquement position. Elle cumule cible commerciale (clients) et stakeholders multiples (ONG, régulateurs, médias) — modèle **mixte produit/entreprise** au sens de Cutlip. La situation actuelle (essor de l'IA générative dans la beauté) crée une opportunité d'agenda-setting (McCombs niveau 1) car le sujet est encore peu traité.
+
+**§ 2 — Cadre théorique**
+> Je mobilise **Birkigt-Stadler (1986)** pour aligner valeurs (real beauty, refus stéréotypes IA), communication (campagne), comportements (engagement à ne pas utiliser d'IA) et symboles (logo intégrant un sceau « no AI »). La stratégie de message correspond à la **persuasion + dialogique de Werder (2014)** : émotion + appel à un dialogue ouvert avec consommateurs. J'opte pour le modèle **two-way symmetric de Grunig & Hunt (1984)**, gage d'excellence (Grunig, 1992).
+
+**§ 3 — Recommandations**
+> - **Objectif Hallahan** : niveau 5 (advocacy/mobilization) — rallier autour de la cause.
+> - **Buyer persona** : femmes 18-35, conscientes des enjeux IA.
+> - **Convoyeur** : main humaine vs main IA générée — métaphore visuelle forte.
+> - **Heuristique** : émotion (slice of life) + témoignages clients.
+> - **KPIs Lindenmann** : OUT-TAKE (recall campagne), OUTCOME (changement d'attitude mesuré par Kelly grid pré/post), INSTITUTIONNEL (license to operate, partenariats ONG).
+> - **Risque** : scrutiny accrue (cas Dove-Unilever-Axe), prévoir audit éthique transverse.
+
+::: {.callout-tip collapse="true"}
+## La recette en 1 ligne
+Analyse rapide → 2 théories citées avec auteurs et dates → 3-4 recommandations concrètes mobilisant les frameworks (Hallahan, Werder, Lindenmann).
+:::
+
+## Pièges à éviter — top 5
+
+::: {.callout-warning}
+## 5 pièges qui font perdre des points
+1. **Copier-coller le cours** sans application → 0/9 garanti. Le jury attend de l'**application**.
+2. **Oublier de citer les auteurs** (Grunig, Birkigt-Stadler, Hallahan, Lindenmann…) → -2 à -3 pts.
+3. **Confondre OUTPUT et OUTCOME** (publier ≠ réussir).
+4. **Confondre identité, image et réputation** : identité = ce qu'on veut être ; image = ce qui est perçu à un moment ; réputation = perception durable et globale.
+5. **Choisir le mauvais modèle Grunig** : ex. recommander press agentry pour une crise (jamais !).
+:::
+
+## Top sujets probables — QCM contenu (5 par bloc)
+
+### Bloc 1
+1. Différencier les **4 modèles Grunig & Hunt** sur direction/persuasion.
+2. Identifier un **pilier Birkigt-Stadler** dans un exemple.
+3. Reconnaître **outbound vs inbound** dans une description.
+4. Catégoriser un influenceur (méga/macro/micro/nano).
+5. Identifier un **risque éthique** (honnêteté, autonomie, justice, non-malfaisance) dans une situation.
+
+### Bloc 2
+1. Identifier un **type Mitchell-Agle-Wood** (dormant, dependent, definitive…) selon les attributs.
+2. Reconnaître un **objectif Hallahan** (awareness/info/persuasion/engagement/advocacy).
+3. Reconnaître une **stratégie Werder** (informative/argumentation/persuasion/dialogique).
+4. Identifier le **niveau de KPI Lindenmann** (output/out-take/outcome/institutionnel).
+5. Caractériser un **public Kim-Ni-Sha** (non-public/latent/aware/active).
+
+### Bloc 3
+1. Identifier la **culture Cameron-Quinn** (clan, adhocracy, market, hierarchy).
+2. Reconnaître un **niveau d'agenda-setting** (objets/attributs/NAS).
+3. Identifier une **perspective Krone-Jablin-Putnam** dans une analyse de comm interne.
+4. Caractériser une **stratégie de crise** (dénégation/justification/excuses/réparation/silence).
+5. Identifier un **« I » de Baron** (Issues/Interests/Institutions/Information).
+
+## Top sujets probables — QCM réflexion (3 par bloc)
+
+### Bloc 1 (réflexion)
+1. **Cas Dove** : quels piliers Birkigt-Stadler sont mobilisés dans Real Beauty ? Quelle est la cohérence symbole-valeurs ?
+2. **Cas (mini)** : une pub décrite — quel modèle Grunig ? Quelle heuristique ? Quel public ELM ?
+3. **Buyer persona** : à partir d'un brief, identifier les éléments manquants ou incohérents.
+
+### Bloc 2 (réflexion)
+1. **Cas EcoAlf** : cartographier 4 parties prenantes selon Mitchell-Agle-Wood.
+2. **Plan de communication** : aligner objectif Hallahan + stratégie Werder + KPI Lindenmann pour une situation donnée.
+3. **Crise sociale** : choisir entre stratégie persuasive et dialogique selon profil du public.
+
+### Bloc 3 (réflexion)
+1. **Cas Amazon** : identifier la culture C&Q et proposer un levier de comm interne.
+2. **Cas Barilla** : analyser la crise via les 3 niveaux d'agenda-setting.
+3. **Comm interne** : choisir une perspective Krone-Jablin-Putnam pour une situation et la justifier.
+
+## Top 5 sujets probables — question d'élaboration
+
+::: {.callout-important}
+## Mes 5 paris pour la question ouverte
+1. **Dove Anti-IA** : élaborer une campagne avec valeurs (Birkigt-Stadler), brief (Rossiter & Percy), KPI (Lindenmann).
+2. **Élaborer une campagne advocacy** pour une cause sociale, en mobilisant Hallahan, Werder, et risques éthiques (Yildirim).
+3. **Plan stakeholders pour une marque éthique** type EcoAlf : Mitchell-Agle-Wood + Grunig excellence + Lindenmann.
+4. **Gérer une crise comme Barilla** : structurer une sortie de crise mobilisant agenda-setting, Birkigt-Stadler, Baron.
+5. **Créer une culture organisationnelle** type Amazon vers Clan : CVF, identification organisationnelle (Smidts), 7 perspectives Krone-Jablin-Putnam.
+:::
+
+## Discipline d'examen — checklist 48h avant
+
+::: {.callout-warning}
+## Ce que tu fais
+- [ ] Réciter les **listes numérotées** de tête (4 piliers, 7 types, 5 objectifs, 4 KPIs)
+- [ ] **Citer 3 auteurs** par bloc minimum (avec date)
+- [ ] Rédiger **1 question d'élaboration type** sur un cas (timer 25 min)
+- [ ] Relire les **4 cas** (Dove, EcoAlf, Amazon, Barilla) et la théorie associée
+- [ ] Avoir en tête : Grunig = excellence ; Birkigt = identité ; Hallahan = objectifs ; Werder = message ; Lindenmann = KPIs ; CVF = culture ; McCombs = agenda
+- [ ] **Dormir 8h** la veille — la fatigue tue les QCM réflexion
+:::
+
+## Discipline d'examen — pendant l'épreuve
+
+::: {.callout-tip}
+## Workflow recommandé (estimation ~90 min)
+1. **0-25 min** : QCM contenu (1 min/q × 15)
+2. **25-65 min** : QCM réflexion (4-5 min/q × 9)
+3. **65-90 min** : question d'élaboration (25 min)
+4. **Marge 5-10 min** : relecture rapide
+
+Si tu coinces sur un QCM, **marque-le** et reviens.
+:::
+
+::: {.callout-note}
+## Récapitulatif Format examen
+- **15+9+1 = 25 q, 60 pts** ; note = ((SCORE × 5/60) + 1)
+- **Q d'élaboration = 9 pts** → 25 min, structure en 3 paragraphes (analyse + théories citées + recos)
+- **Top probables QCM contenu** : 4 modèles Grunig, 4 piliers Birkigt, 7 types M-A-W, 5 objectifs Hallahan, 4 KPIs Lindenmann, 4 cultures C&Q, 3 niveaux agenda
+- **Top probables question ouverte** : Dove anti-IA, advocacy, stakeholders éthiques, crise type Barilla, culture type Amazon
+- **Pièges majeurs** : copier-coller, oublier auteurs, OUTPUT≠OUTCOME, identité≠image≠réputation
+:::
